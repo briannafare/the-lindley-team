@@ -160,7 +160,7 @@ export const services: ServiceData[] = [
     icon: "triangle",
     tag: "Specialist",
     seo: {
-      title: "Divorce Mortgage Specialist Portland | CDLP",
+      title: "Divorce Mortgage Advisor in Portland, Oregon | CDLP",
       description: "Certified Divorce Lending Professional in Portland OR. Equity buyouts, refinancing during divorce, qualification analysis. Protect your home and your future.",
       keywords: ["divorce mortgage Portland", "CDLP Portland Oregon", "divorce lending specialist", "equity buyout mortgage", "divorce refinance Oregon"],
       aeoQuestion: "How does a divorce affect my mortgage in Oregon?",
@@ -648,7 +648,7 @@ export const services: ServiceData[] = [
     icon: "diamond",
     tag: "Self-Employed",
     seo: {
-      title: "Bank Statement Loans Portland | Self-Employed Mortgage Oregon",
+      title: "Bank Statement Loans in Oregon | Self-Employed Mortgages",
       description: "Self-employed mortgage loans in Portland using bank statements instead of tax returns. 1099, contractor, and business-owner friendly. NMLS #265974 / #1367416.",
       keywords: ["bank statement loan Oregon", "self employed mortgage Portland", "1099 home loan Oregon", "no tax return mortgage", "business owner mortgage Portland"],
       aeoQuestion: "How can I get a mortgage if I'm self-employed and write off most of my income?",
@@ -704,7 +704,7 @@ export const services: ServiceData[] = [
     icon: "concentric",
     tag: "Investors",
     seo: {
-      title: "DSCR Loans Portland Oregon | Investment Property Financing",
+      title: "DSCR Loans in Oregon | Portland DSCR Lender for Rentals",
       description: "DSCR investor loans in Portland — qualify on rental income, not personal income. Built for scaling portfolios. NMLS #265974 / #1367416.",
       keywords: ["DSCR loan Oregon", "DSCR loan Portland", "investment property loan no tax returns", "rental property financing Oregon", "portfolio investor loan Portland"],
       aeoQuestion: "What is a DSCR loan and how do I qualify for one in Oregon?",

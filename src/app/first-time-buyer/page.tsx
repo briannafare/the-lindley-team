@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 const REASSURANCE = [
   { stat: "3%", label: "Down payment on many conventional loans — less on FHA/VA" },
   { stat: "OHCS", label: "Oregon down-payment assistance we help you tap" },
-  { stat: "24/7", label: "A real person answers — no voicemail" },
+  { stat: "35", label: "Years of combined experience between David and Bri" },
 ];
 
 const STEPS = [

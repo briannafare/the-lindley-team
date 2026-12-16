@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import Link from "next/link";
+import { PROSE } from "@/components/article/AiSearchArticle";
+import { getIssues } from "@/lib/market-read";
 
 // The owned front door for the Portland Market Read email list. The form itself
 // lives in GHL (form be9tK3J2ZrtgKu3KTxYZ, location pe2yBdfaVo406b3BaavZ) and is
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
 // this file), not invented. Bump MARKET_READ_MODIFIED each time a monthly issue/page update ships.
 // Data source line: the page itself says the figures come from RMLS's monthly Portland sales report.
 const MARKET_READ_PUBLISHED = "2026-09-01";
-const MARKET_READ_MODIFIED = "2026-09-01";
+const MARKET_READ_MODIFIED = getIssues()[0]?.published ?? "2026-09-01";
 const MARKET_READ_LD = {
   "@context": "https://schema.org",
   "@type": "Article",
@@ -39,6 +42,7 @@ const MARKET_READ_LD = {
 };
 
 export default function MarketReadPage() {
+  const [latest, ...past] = getIssues();
   return (
     <>
       <script
@@ -74,6 +78,26 @@ export default function MarketReadPage() {
             </p>
           </div>
 
+          {latest && (
+            <section className="mt-12 border-t border-border pt-10">
+              <p className="text-[0.72rem] font-bold tracking-[0.2em] uppercase text-ink-light">Latest issue · {latest.label}</p>
+              <h2 className="font-serif font-semibold text-[clamp(26px,3.6vw,38px)] leading-[1.05] mt-3 mb-6">
+                <Link href={`/market-read/${latest.month}`}>{latest.title}</Link>
+              </h2>
+              <div className={PROSE} dangerouslySetInnerHTML={{ __html: latest.html }} />
+              {past.length > 0 && (
+                <div className="mt-10">
+                  <p className="text-[0.72rem] font-bold tracking-[0.2em] uppercase text-ink-light mb-3">Past issues</p>
+                  <ul className="space-y-2">
+                    {past.map((p) => (
+                      <li key={p.month}><Link className="underline" href={`/market-read/${p.month}`}>{p.label}: {p.title}</Link></li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </section>
+          )}
+          <h2 id="signup" className="mt-12 font-serif font-semibold text-[clamp(24px,3vw,32px)] scroll-mt-24">Get it by email</h2>
           <div className="mt-10">
             <iframe
               src={`https://api.leadconnectorhq.com/widget/form/${FORM_ID}`}
