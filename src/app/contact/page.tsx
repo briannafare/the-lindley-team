@@ -59,7 +59,7 @@ export default function ContactPage() {
                   },
                   {
                     label: "Hours",
-                    display: "24/7 — answered by a real person, no voicemail",
+                    display: "Mon–Fri 8 AM–7 PM · Sat–Sun 9 AM–5 PM",
                     href: null,
                     isLink: false,
                   },

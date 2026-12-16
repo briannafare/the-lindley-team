@@ -108,7 +108,7 @@ export default function Nav() {
               : "border-b border-transparent py-4"
         }`}
       >
-        <div className="max-w-[1440px] mx-auto px-4 sm:px-5 lg:px-[54px] flex items-center justify-between gap-2.5 sm:gap-6">
+        <div className="max-w-[1440px] mx-auto px-4 max-[359px]:px-3 sm:px-5 lg:px-[54px] flex items-center justify-between gap-2.5 max-[359px]:gap-1.5 sm:gap-6">
           {/* Brand lockup — the David & Bri / The ChandlerLindley Team logo, with
               "@ Movement Mortgage" underneath. sr-only keeps the full name
               in the DOM for SEO/screen readers. */}
@@ -126,7 +126,7 @@ export default function Nav() {
               height="310"
               className="h-10 sm:h-14 lg:h-16 w-auto transition-transform duration-500 group-hover/brand:scale-[1.02] origin-left"
             />
-            <span className="pl-0.5 font-body text-[0.56rem] sm:text-[0.66rem] font-semibold tracking-[0.16em] sm:tracking-[0.2em] uppercase text-ink-mid whitespace-nowrap" aria-hidden>
+            <span className="pl-0.5 font-body text-[0.56rem] sm:text-[0.66rem] font-semibold tracking-[0.16em] max-[359px]:tracking-[0.06em] sm:tracking-[0.2em] uppercase text-ink-mid whitespace-nowrap" aria-hidden>
               <span className="font-serif italic text-orange normal-case tracking-normal text-[1.35em] align-middle mr-0.5">@</span>
               Movement Mortgage
             </span>
@@ -138,14 +138,14 @@ export default function Nav() {
           </div>
 
           {/* Right controls */}
-          <div className="relative z-50 flex items-center gap-2 sm:gap-3 shrink-0 pt-0.5">
+          <div className="relative z-50 flex items-center gap-2 max-[359px]:gap-1 sm:gap-3 shrink-0 pt-0.5">
             {/* Menu toggle — shown on scroll (xl) and always below xl */}
             <button
               onClick={() => setOpen((v) => !v)}
               aria-label={open ? "Close menu" : "Open menu"}
               aria-expanded={open}
               aria-controls="site-menu"
-              className={`${scrolled ? "xl:inline-flex" : "xl:hidden"} inline-flex min-h-11 min-w-11 items-center justify-center gap-2 font-body text-[0.72rem] font-semibold tracking-[0.14em] uppercase text-ink hover:text-orange transition-colors`}
+              className={`${scrolled ? "xl:inline-flex" : "xl:hidden"} inline-flex min-h-11 min-w-11 max-[359px]:min-w-9 items-center justify-center gap-2 font-body text-[0.72rem] font-semibold tracking-[0.14em] uppercase text-ink hover:text-orange transition-colors`}
             >
               <span className="hidden sm:inline">{open ? "Close" : "Menu"}</span>
               <span className="relative w-6 h-[14px] flex flex-col justify-between">
@@ -163,7 +163,7 @@ export default function Nav() {
               onClick={() => setOpen(false)}
               variant="primary"
               size="md"
-              className="max-sm:min-h-11 max-sm:pl-4 max-sm:pr-4 max-sm:py-2.5 max-sm:[&>span:last-child]:hidden"
+              className="max-sm:min-h-11 max-sm:pl-4 max-sm:pr-4 max-sm:py-2.5 max-sm:[&>span:last-child]:hidden max-[359px]:pl-3 max-[359px]:pr-3 max-[359px]:text-[0.62rem] max-[359px]:tracking-[0.06em]"
             >
               Apply now
             </Btn>

@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { neighborhoods } from "@/lib/neighborhoods";
 import { CALCULATOR_TOOLS } from "@/lib/calculator-tools";
 import { getAiPages } from "@/lib/ai-search-pages";
+import { getIssues } from "@/lib/market-read";
 import { sanityFetch } from "@/sanity/lib/fetch";
 import { sitemapQuery } from "@/sanity/lib/queries";
 
@@ -102,5 +103,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.5,
   }));
 
-  return [...staticRoutes, ...serviceRoutes, ...compareRoutes, ...calculatorRoutes, ...neighborhoodRoutes, ...blogRoutes];
+  const marketReadRoutes = getIssues().map((i) => ({
+    url: `${BASE}/market-read/${i.month}`,
+    lastModified: new Date(i.published),
+    changeFrequency: "yearly" as const,
+    priority: 0.5,
+  }));
+
+  return [...staticRoutes, ...marketReadRoutes, ...serviceRoutes, ...compareRoutes, ...calculatorRoutes, ...neighborhoodRoutes, ...blogRoutes];
 }

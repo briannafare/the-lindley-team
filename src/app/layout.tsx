@@ -89,9 +89,13 @@ const ORG_LD = {
     { "@type": "State", name: "Oregon" },
     { "@type": "State", name: "Washington" },
   ],
-  sameAs: [
-    "https://www.google.com/maps/place/The+Lindley+Team,+Mortgage+Lenders/@45.4103477,-122.7485929,17z",
+  // Same hours as the Google Business Profile (checked 2026-12-16). Change both together.
+  openingHoursSpecification: [
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "08:00", closes: "19:00" },
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Saturday", "Sunday"], opens: "09:00", closes: "17:00" },
   ],
+  hasMap: "https://maps.google.com/?cid=4625597635127871751",
+  sameAs: ["https://maps.google.com/?cid=4625597635127871751"],
   employee: [
     {
       "@type": "Person",
