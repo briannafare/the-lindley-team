@@ -6,7 +6,8 @@ const nextConfig = {
       "/md/[kind]/[slug]": ["./content/ai-search/**/*"],
       "/llms.txt": ["./content/ai-search/**/*"],
       "/llms-full.txt": ["./content/ai-search/**/*"],
-      "/sitemap.xml": ["./content/ai-search/**/*"],
+      "/sitemap.xml": ["./content/ai-search/**/*", "./content/market-read/**/*"],
+      "/api/freshness": ["./content/market-read/**/*"],
     },
   },
   async headers() {

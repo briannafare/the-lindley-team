@@ -1,3 +1,7 @@
+import { STANDARD_DEDUCTION, TAX_YEAR, saltCapFor } from "@/lib/calculators/tax-deduction";
+
+const usd = (n: number) => "$" + n.toLocaleString("en-US");
+
 // ── Calculator tools ─────────────────────────────────────────────────────────
 // Standalone tools that don't map to a loan product, so they live under
 // /calculators/* rather than /services/*. Loan-product calculators (FHA, VA,
@@ -134,12 +138,12 @@ export const CALCULATOR_TOOLS: CalculatorTool[] = [
     short: "Tax deduction",
     metaTitle: "Mortgage Interest Tax Deduction Estimator",
     metaDescription:
-      "Estimate your federal tax saving from mortgage interest and property tax, against the standard deduction, the $750k mortgage cap, and the $10k SALT cap.",
+      "Estimate your federal tax saving from mortgage interest and property tax, against the standard deduction, the $750k mortgage cap, and the SALT cap.",
     intro:
       "Estimates the federal tax saving from mortgage interest and property tax — measured against the standard deduction, the mortgage interest cap, and the SALT cap, so the number is one you can rely on.",
     question: "Is mortgage interest still tax deductible?",
     answer:
-      "Yes, but far fewer people benefit than assume they do. Interest is deductible on up to $750,000 of mortgage debt and property tax falls under the $10,000 SALT cap — and you only gain if those combined itemized deductions exceed the standard deduction ($16,100 single / $32,200 married filing jointly for 2026). Below that you take the standard deduction and the mortgage saves you nothing at tax time.",
+      `Yes, but far fewer people benefit than assume they do. Interest is deductible on up to $750,000 of mortgage debt, and property tax counts toward the SALT cap (${usd(saltCapFor("single", 0))} for most filers in ${TAX_YEAR}, lower at higher incomes). You only gain if those itemized deductions add up to more than the standard deduction (${usd(STANDARD_DEDUCTION.single)} single, ${usd(STANDARD_DEDUCTION.married_filing_jointly)} married filing jointly for ${TAX_YEAR}). Below that you take the standard deduction, and the mortgage saves you nothing at tax time.`,
     related: [
       { label: "Home purchase loans", href: "/services/purchase" },
       { label: "Refinance", href: "/services/refinance" },
