@@ -1,12 +1,12 @@
 # Puts scheduled data updates live without a person merging them: the monthly Portland Market Read
-# issue (cloud task "Lindley · Market Read writer") and the yearly loan-limit refresh. Only branches
-# named claude/market-read-* or claude/loan-limits-* are considered, and only if every changed file
+# issue (cloud task "Lindley · Market Read writer") and the yearly loan-limit and tax-year refreshes. Only
+# branches named claude/market-read-*, claude/loan-limits-* or claude/tax-year-* are considered, and only if every changed file
 # passes scripts/check-data-update.py. Anything else fails here and stays unmerged; the n8n watchdog
 # then texts Bri and David that the month's issue is missing.
 name: Data updates
 on:
   push:
-    branches: ["claude/market-read-*", "claude/loan-limits-*"]
+    branches: ["claude/market-read-*", "claude/loan-limits-*", "claude/tax-year-*"]
 permissions:
   contents: write
 concurrency: data-updates
@@ -23,10 +23,10 @@ jobs:
           echo "$files"
           python3 scripts/check-data-update.py $files
       - uses: actions/setup-node@v4
-        if: contains(github.ref_name, 'loan-limits')
+        if: ${{ !contains(github.ref_name, 'market-read') }}
         with: { node-version: 20, cache: npm }
       - name: Type-check
-        if: contains(github.ref_name, 'loan-limits')
+        if: ${{ !contains(github.ref_name, 'market-read') }}
         run: npm ci && npx tsc --noEmit -p .
       - name: Merge into main
         run: |

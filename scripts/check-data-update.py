@@ -1,5 +1,5 @@
 """Gate for branches that update site data without a person reviewing them (cloud Market Read
-writer, yearly loan-limit refresh). Run by .github/workflows/data-updates.yml.
+writer, yearly loan-limit and tax-year refresh). Run by .github/workflows/data-updates.yml.
     python3 scripts/check-data-update.py <changed file>...
 Fails unless every changed file is an allowed data file and each one is well formed."""
 import re, sys
@@ -28,6 +28,12 @@ for f in sys.argv[1:]:
         for k in ("year:", "effective:", "conforming:", "fha:", "prior:", "sources:"):
             if k not in s: errors.append(f"{f}: missing {k}")
         if not re.findall(r'"\$\d{3},\d{3}"', s): errors.append(f"{f}: limits must be dollar strings like \"$855,400\"")
+    elif f == "src/lib/calculators/tax-deduction.ts":
+        s = open(f).read()
+        y = re.search(r"export const TAX_YEAR = (\d{4});", s)
+        if not y: errors.append(f"{f}: TAX_YEAR missing")
+        for k in ("STANDARD_DEDUCTION", "MORTGAGE_CAP", "SALT_RULES", "BRACKETS"):
+            if k not in s: errors.append(f"{f}: missing {k}")
     else:
         errors.append(f"{f}: not an auto-merge data file")
 if not sys.argv[1:]:
