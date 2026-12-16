@@ -1,0 +1,38 @@
+# Puts scheduled data updates live without a person merging them: the monthly Portland Market Read
+# issue (cloud task "Lindley · Market Read writer") and the yearly loan-limit refresh. Only branches
+# named claude/market-read-* or claude/loan-limits-* are considered, and only if every changed file
+# passes scripts/check-data-update.py. Anything else fails here and stays unmerged; the n8n watchdog
+# then texts Bri and David that the month's issue is missing.
+name: Data updates
+on:
+  push:
+    branches: ["claude/market-read-*", "claude/loan-limits-*"]
+permissions:
+  contents: write
+concurrency: data-updates
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Check the changed files
+        run: |
+          git fetch origin main
+          files=$(git diff --name-only origin/main...HEAD)
+          echo "$files"
+          python3 scripts/check-data-update.py $files
+      - uses: actions/setup-node@v4
+        if: contains(github.ref_name, 'loan-limits')
+        with: { node-version: 20, cache: npm }
+      - name: Type-check
+        if: contains(github.ref_name, 'loan-limits')
+        run: npm ci && npx tsc --noEmit -p .
+      - name: Merge into main
+        run: |
+          git config user.name "lindley-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout main
+          git merge --no-ff -m "Data update from ${GITHUB_REF_NAME}" "origin/${GITHUB_REF_NAME}"
+          git push origin main
+          git push origin --delete "${GITHUB_REF_NAME}"
