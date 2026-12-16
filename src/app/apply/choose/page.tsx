@@ -6,7 +6,7 @@ import Btn from "@/components/Btn";
 import { APPLY_BRI, APPLY_DAVID } from "@/lib/apply";
 
 export const metadata: Metadata = {
-  title: "Apply with David or Bri · The Lindley Team",
+  title: "Apply with David or Bri",
   description:
     "Start your mortgage application with David Chandler or Bri Lindley at Movement Mortgage.",
 };

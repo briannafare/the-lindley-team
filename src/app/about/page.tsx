@@ -4,14 +4,14 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Our Story | The Lindley Team at Movement Mortgage | Portland | NMLS #1367416 / #265974",
+  title: "About Us: Portland Mortgage Loan Officers",
   description:
-    "Two decades in the making. Meet David Chandler & Bri Lindley — The Lindley Team at Movement Mortgage. Portland loan officers serving Oregon, Washington & Arizona. NMLS #1367416 / #265974.",
+    "Two decades in the making. Meet David Chandler & Bri Lindley — The ChandlerLindley Team at Movement Mortgage. Portland loan officers serving Oregon, Washington & Arizona. NMLS #1367416 / #265974.",
 };
 
 const FAQS = [
   {
-    q: "What areas does The Chandler/Lindley Lending Team serve?",
+    q: "What areas does The ChandlerLindley Team serve?",
     a: "Our roots are in the Portland area. Bri is licensed in Oregon and Washington; David is licensed in Oregon, Washington, and Arizona. If you're buying outside those states, we hand you to a team at Movement we know and work with directly, and we stay on your file the whole way through so nothing gets lost in the handoff.",
   },
   {
@@ -106,6 +106,7 @@ export default function AboutPage() {
         <section className="pt-[clamp(24px,5vh,56px)] pb-20 relative overflow-hidden">
           <div className="max-w-[1400px] mx-auto px-6 lg:px-10">
             <h1 className="font-serif text-[clamp(3rem,8vw,6rem)] font-semibold leading-[0.92] tracking-[-0.03em] mb-6">
+              <span className="block font-sans not-italic text-[0.72rem] font-bold tracking-[0.2em] uppercase text-ink-light leading-normal mb-4">About us: Portland mortgage loan officers</span>
               Two Decades<br />
               <em className="italic font-medium text-orange">in the Making</em>
             </h1>
@@ -122,7 +123,7 @@ export default function AboutPage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/team/team-duo.webp"
-                alt="David Chandler and Bri Lindley — The Lindley Team"
+                alt="David Chandler and Bri Lindley — The ChandlerLindley Team"
                 width="1520"
                 height="1024"
                 loading="eager"
@@ -131,7 +132,7 @@ export default function AboutPage() {
               />
             </div>
             <p className="font-body text-[0.68rem] tracking-[0.14em] uppercase text-ink-light mt-3">
-              David Chandler &amp; Bri Lindley · The Lindley Team
+              David Chandler &amp; Bri Lindley · The ChandlerLindley Team
             </p>
           </div>
         </section>
@@ -150,7 +151,7 @@ export default function AboutPage() {
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src="/team/tammi.jpg"
-                        alt="Tammi Lindley, founder of The Lindley Team"
+                        alt="Tammi Lindley, founder of The ChandlerLindley Team"
                         width={288}
                         height={325}
                         loading="lazy"

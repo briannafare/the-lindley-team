@@ -47,7 +47,7 @@ export const CALCULATOR_TOOLS: CalculatorTool[] = [
     slug: "rent-vs-buy",
     name: "Rent vs Buy Calculator",
     short: "Rent vs buy",
-    metaTitle: "Rent vs Buy Calculator — Portland, Oregon | The Lindley Team",
+    metaTitle: "Rent vs Buy Calculator — Portland, Oregon",
     metaDescription:
       "Compare renting against buying in Portland over time: equity, appreciation, closing costs, maintenance, and the tax picture — including whether you would actually clear the standard deduction.",
     intro:
@@ -64,7 +64,7 @@ export const CALCULATOR_TOOLS: CalculatorTool[] = [
     slug: "house-hacking",
     name: "House Hacking & Multi-Unit Affordability",
     short: "House hacking",
-    metaTitle: "House Hacking Calculator — Portland Duplex & Multi-Unit | The Lindley Team",
+    metaTitle: "House Hacking Calculator — Portland Duplex & Multi-Unit",
     metaDescription:
       "Buy a 2-4 unit property in Portland, live in one unit, and let rent cover the mortgage. Models owner-occupied multi-unit financing, rental income offset, and your true out-of-pocket payment.",
     intro:
@@ -81,7 +81,7 @@ export const CALCULATOR_TOOLS: CalculatorTool[] = [
     slug: "cash-to-close",
     name: "Cash to Close Calculator",
     short: "Cash to close",
-    metaTitle: "Cash to Close Calculator — What You Bring to Closing | The Lindley Team",
+    metaTitle: "Cash to Close Calculator — What You Bring to Closing",
     metaDescription:
       "Estimate the total cash you need at closing on an Oregon or Washington home: down payment, closing costs, prepaid taxes and insurance, escrow reserves, minus credits and earnest money.",
     intro:
@@ -98,7 +98,7 @@ export const CALCULATOR_TOOLS: CalculatorTool[] = [
     slug: "cltv",
     name: "CLTV & Blended Rate Calculator",
     short: "CLTV & blended rate",
-    metaTitle: "CLTV & Blended Rate Calculator — Combined Loan-to-Value | The Lindley Team",
+    metaTitle: "CLTV & Blended Rate Calculator — Combined Loan-to-Value",
     metaDescription:
       "Calculate combined loan-to-value across a first mortgage and a HELOC or second lien, and the blended interest rate across both — the figures lenders underwrite to.",
     intro:
@@ -115,7 +115,7 @@ export const CALCULATOR_TOOLS: CalculatorTool[] = [
     slug: "debt-consolidation",
     name: "Debt Consolidation & Blended Rate Refi",
     short: "Debt consolidation",
-    metaTitle: "Debt Consolidation Refinance Calculator — Blended Rate | The Lindley Team",
+    metaTitle: "Debt Consolidation Refinance Calculator — Blended Rate",
     metaDescription:
       "Roll high-rate credit cards and loans into a cash-out refinance and see the true comparison: blended rate, monthly savings, and the lifetime interest cost of re-amortizing over 30 years.",
     intro:
@@ -132,14 +132,14 @@ export const CALCULATOR_TOOLS: CalculatorTool[] = [
     slug: "tax-deduction",
     name: "Mortgage Tax Deduction Estimator",
     short: "Tax deduction",
-    metaTitle: "Mortgage Interest Tax Deduction Estimator | The Lindley Team",
+    metaTitle: "Mortgage Interest Tax Deduction Estimator",
     metaDescription:
       "Estimate your federal tax saving from mortgage interest and property tax, against the standard deduction, the $750k mortgage cap, and the $10k SALT cap.",
     intro:
       "Estimates the federal tax saving from mortgage interest and property tax — measured against the standard deduction, the mortgage interest cap, and the SALT cap, so the number is one you can rely on.",
     question: "Is mortgage interest still tax deductible?",
     answer:
-      "Yes, but far fewer people benefit than assume they do. Interest is deductible on up to $750,000 of mortgage debt and property tax falls under the $10,000 SALT cap — and you only gain if those combined itemized deductions exceed the standard deduction ($14,600 single / $29,200 married filing jointly for 2024). Below that you take the standard deduction and the mortgage saves you nothing at tax time.",
+      "Yes, but far fewer people benefit than assume they do. Interest is deductible on up to $750,000 of mortgage debt and property tax falls under the $10,000 SALT cap — and you only gain if those combined itemized deductions exceed the standard deduction ($16,100 single / $32,200 married filing jointly for 2026). Below that you take the standard deduction and the mortgage saves you nothing at tax time.",
     related: [
       { label: "Home purchase loans", href: "/services/purchase" },
       { label: "Refinance", href: "/services/refinance" },
@@ -149,7 +149,7 @@ export const CALCULATOR_TOOLS: CalculatorTool[] = [
     slug: "move-up",
     name: "Move-Up Buyer Calculator",
     short: "Move-up buyer",
-    metaTitle: "Move-Up Buyer Calculator — Sell and Buy in Portland | The Lindley Team",
+    metaTitle: "Move-Up Buyer Calculator — Sell and Buy in Portland",
     metaDescription:
       "Selling one Portland home and buying the next: net proceeds after costs and payoff, the new payment, and what giving up a low locked-in rate really costs.",
     intro:
@@ -166,7 +166,7 @@ export const CALCULATOR_TOOLS: CalculatorTool[] = [
     slug: "buy-now-vs-wait",
     name: "Buy Now vs Wait Calculator",
     short: "Buy now vs wait",
-    metaTitle: "Buy Now or Wait? Portland Home Price & Rate Calculator | The Lindley Team",
+    metaTitle: "Buy Now or Wait? Portland Home Price & Rate Calculator",
     metaDescription:
       "Model buying a Portland home now against waiting: price appreciation versus rate changes, extra rent paid while waiting, and the down payment you would save.",
     intro:
@@ -181,9 +181,9 @@ export const CALCULATOR_TOOLS: CalculatorTool[] = [
   },
   {
     slug: "payment-strategy",
-    name: "Payment Strategy Optimizer",
+    name: "Mortgage Payoff Calculator",
     short: "Payoff strategy",
-    metaTitle: "Mortgage Payoff Strategy Calculator — Extra Payments | The Lindley Team",
+    metaTitle: "Mortgage Payoff Strategy Calculator — Extra Payments",
     metaDescription:
       "Compare mortgage payoff strategies side by side: extra monthly payments, bi-weekly payments, one extra payment a year, and lump sums — with interest saved and time cut from the loan.",
     intro:

@@ -6,7 +6,7 @@ import NeighborhoodBrowser from "@/components/neighborhoods/NeighborhoodBrowser"
 import { neighborhoods } from "@/lib/neighborhoods";
 
 export const metadata: Metadata = {
-  title: "Portland Neighborhoods | The Lindley Team",
+  title: "Portland Neighborhood Guide for Home Buyers",
   description:
     "Your Portland mortgage lender should know these streets as well as you do. Browse neighborhood guides for home prices, schools, commute times, and local life — then talk to Bri.",
 };

@@ -5,7 +5,9 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import EditorialImage from "@/components/neighborhoods/EditorialImage";
 import { NeighborhoodData } from "@/lib/neighborhoods";
-import { neighborhoods } from "@/lib/neighborhoods";
+import { neighborhoods, buyingLabel } from "@/lib/neighborhoods";
+import RelatedLinks from "@/components/RelatedLinks";
+import { NEIGHBORHOOD_RELATED } from "@/lib/related-links";
 
 // ---------- helpers ----------
 
@@ -100,6 +102,7 @@ export default function NeighborhoodPageLayout({
 }: {
   neighborhood: NeighborhoodData;
 }) {
+  const label = buyingLabel(neighborhood);
   const words = neighborhood.name.split(" ");
   const lastWord = words[words.length - 1];
   const leadWords = words.slice(0, words.length - 1).join(" ");
@@ -121,13 +124,16 @@ export default function NeighborhoodPageLayout({
               >
                 ← Neighborhoods
               </Link>
-              <p className="text-[0.68rem] font-bold tracking-[0.2em] uppercase text-ink-light mt-4 mb-3">
-                {neighborhood.city}, {neighborhood.state}
-              </p>
               <h1 className="font-serif font-semibold text-[clamp(3rem,7.5vw,6rem)] leading-[0.92] tracking-[-0.02em] mb-4">
+                <span className="block font-sans text-[0.68rem] font-bold tracking-[0.2em] uppercase text-ink-light leading-normal mt-4 mb-3">
+                  {label.lead}
+                </span>
                 {leadWords && <span>{leadWords} </span>}
                 <span className="italic font-medium text-orange">
                   {lastWord}
+                </span>
+                <span className="block font-sans text-[0.68rem] font-bold tracking-[0.2em] uppercase text-ink-light leading-normal mt-3">
+                  {label.whereLong}
                 </span>
               </h1>
               <p className="text-lg text-ink-mid font-normal leading-relaxed max-w-[560px] mb-8">
@@ -392,6 +398,8 @@ export default function NeighborhoodPageLayout({
           </div>
         </div>
       </section>
+
+      <RelatedLinks title="Planning a purchase" links={NEIGHBORHOOD_RELATED} />
 
       {/* ── 8.5 Personal moment — David & Bri (emotional/human) ── */}
       <section className="py-16 border-t border-border">

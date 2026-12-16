@@ -379,7 +379,7 @@ export default function RentVsBuyCalculator() {
                 </div>
               </div>
               <p className="mt-3 text-xs text-indigo-700 leading-relaxed border-t border-indigo-200 pt-3">
-                Estimated federal deduction on mortgage interest + property tax (SALT capped at {filingStatus === "married_filing_separately" ? "$5,000" : "$10,000"}/yr) at your {r.marginalTaxRatePct}% marginal rate. Year-1 is highest because interest is front-loaded; savings decrease as the loan pays down. This is an educational estimate — not tax advice. Assumes you itemize and total deductions exceed the standard deduction.
+                Estimated federal deduction on mortgage interest + property tax (state and local tax capped at {filingStatus === "married_filing_separately" ? "$20,200" : "$40,400"}/yr for 2026) at your {r.marginalTaxRatePct}% marginal rate. Year-1 is highest because interest is front-loaded; savings decrease as the loan pays down. This is an educational estimate — not tax advice. Assumes you itemize and total deductions exceed the standard deduction.
               </p>
             </div>
 

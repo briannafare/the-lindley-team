@@ -23,22 +23,22 @@ const inter = Inter({
 });
 
 const SITE_URL = "https://thelindleyteam.com";
-const SITE_TITLE = "The Lindley Team at Movement Mortgage — David & Bri · Portland";
+const SITE_TITLE = "Portland Mortgage Lender | The ChandlerLindley Team at Movement Mortgage";
 const SITE_DESC =
-  "Portland mortgages with straight answers: David Chandler & Bri Lindley of The Lindley Team at Movement Mortgage. 35 years combined, 210 five-star reviews. Licensed in OR, WA & AZ. NMLS 265974 / 1367416.";
+  "Portland mortgages with straight answers: David Chandler & Bri Lindley of The ChandlerLindley Team at Movement Mortgage. 35 years combined, 210 five-star reviews. Licensed in OR, WA & AZ. NMLS 265974 / 1367416.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: SITE_TITLE,
-    template: "%s | The Lindley Team",
+    template: "%s | The ChandlerLindley Team",
   },
   description: SITE_DESC,
   openGraph: {
     type: "website",
     locale: "en_US",
     url: SITE_URL,
-    siteName: "The Lindley Team at Movement Mortgage",
+    siteName: "The ChandlerLindley Team at Movement Mortgage",
     title: SITE_TITLE,
     description: SITE_DESC,
   },
@@ -54,7 +54,7 @@ const ORG_LD = {
   "@context": "https://schema.org",
   "@type": "FinancialService",
   "@id": `${SITE_URL}/#lindleyteam`,
-  name: "The Lindley Team at Movement Mortgage",
+  name: "The ChandlerLindley Team at Movement Mortgage",
   url: SITE_URL,
   telephone: "+1-971-754-1771",
   email: "brianna.lindley@movement.com",
@@ -155,7 +155,7 @@ export default function RootLayout({
               style={{ writingMode: "vertical-rl" }}
               className="rotate-180 font-body text-[10px] tracking-[0.32em] uppercase whitespace-nowrap"
             >
-              The Lindley Team&nbsp;&nbsp;·&nbsp;&nbsp;at Movement Mortgage
+              The ChandlerLindley Team&nbsp;&nbsp;·&nbsp;&nbsp;at Movement Mortgage
             </span>
             <span className="font-body text-[10px] tracking-[0.2em]">PDX</span>
           </div>

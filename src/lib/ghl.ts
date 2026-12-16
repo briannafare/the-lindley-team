@@ -1,5 +1,5 @@
 // ── GHL / LeadConnector integration config ──────────────────────────────────
-// The Lindley Team sub-account. Forms POST to /api/lead with a `formType`; the
+// The ChandlerLindley Team sub-account. Forms POST to /api/lead with a `formType`; the
 // server route (src/app/api/lead/route.ts) forwards to the matching GHL webhook
 // (private env vars). Booking calendars are public LeadConnector embed URLs
 // rendered client-side by <BookingCalendar>, so they use NEXT_PUBLIC_ vars.

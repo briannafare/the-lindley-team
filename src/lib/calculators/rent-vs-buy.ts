@@ -17,58 +17,16 @@
  *   Negative → renting leaves you with more net wealth.
  *
  * Tax savings are an educational estimate only — not tax advice.
- * Uses 2024 federal brackets / deduction limits.
+ * Uses the federal brackets and deduction limits in ./tax-deduction.
  */
 
 import { calculateMonthlyPi, buildAmortizationSchedule } from "./amortization";
 import { AmortizationRow } from "./types";
-import { FilingStatus, STANDARD_DEDUCTION } from "./tax-deduction";
+import { FilingStatus, STANDARD_DEDUCTION, MORTGAGE_CAP, getMarginalRate, saltCapFor } from "./tax-deduction";
 
 export type { FilingStatus };
 
-/* ── Tax helpers (2024 federal) ── */
-
-const MORTGAGE_CAP: Record<FilingStatus, number> = {
-  single: 750000,
-  married_filing_jointly: 750000,
-  married_filing_separately: 375000,
-  head_of_household: 750000,
-};
-
-const SALT_CAP: Record<FilingStatus, number> = {
-  single: 10000,
-  married_filing_jointly: 10000,
-  married_filing_separately: 5000,
-  head_of_household: 10000,
-};
-
-// STANDARD_DEDUCTION is imported from ./tax-deduction — one source of truth.
-
-const BRACKETS: Record<FilingStatus, [number, number][]> = {
-  single: [
-    [11600, 0.10], [47150, 0.12], [100525, 0.22],
-    [191950, 0.24], [243725, 0.32], [609350, 0.35], [Infinity, 0.37],
-  ],
-  married_filing_jointly: [
-    [23200, 0.10], [94300, 0.12], [201050, 0.22],
-    [383900, 0.24], [487450, 0.32], [731200, 0.35], [Infinity, 0.37],
-  ],
-  married_filing_separately: [
-    [11600, 0.10], [47150, 0.12], [100525, 0.22],
-    [191950, 0.24], [243725, 0.32], [365600, 0.35], [Infinity, 0.37],
-  ],
-  head_of_household: [
-    [16550, 0.10], [63100, 0.12], [100500, 0.22],
-    [191950, 0.24], [243700, 0.32], [609350, 0.35], [Infinity, 0.37],
-  ],
-};
-
-function getMarginalRate(income: number, status: FilingStatus): number {
-  for (const [max, rate] of BRACKETS[status]) {
-    if (income <= max) return rate;
-  }
-  return 0.37;
-}
+/* ── Tax helpers: one source of truth in ./tax-deduction (tax year TAX_YEAR) ── */
 
 /** Sum interest payments from amortization schedule for a given year (1-indexed). */
 function annualInterestForYear(schedule: AmortizationRow[], year: number): number {
@@ -200,7 +158,7 @@ export function calculateRentVsBuy(inputs: RentVsBuyInputs): RentVsBuyOutputs {
   // Tax setup
   const marginalTaxRate = getMarginalRate(estimatedTaxableIncome, filingStatus);
   const mortgageCap = MORTGAGE_CAP[filingStatus];
-  const saltCap = SALT_CAP[filingStatus];
+  const saltCap = saltCapFor(filingStatus, estimatedTaxableIncome);
   const deductiblePropertyTax = Math.min(annualPropertyTax, saltCap);
   const standardDeduction = STANDARD_DEDUCTION[filingStatus];
   const balanceRatio = loanAmount > mortgageCap ? mortgageCap / loanAmount : 1;

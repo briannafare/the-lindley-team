@@ -3,9 +3,9 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | The Lindley Team at Movement Mortgage",
+  title: "Privacy Policy",
   description:
-    "How The Lindley Team and Movement Mortgage collect, use, and protect your personal information.",
+    "How The ChandlerLindley Team and Movement Mortgage collect, use, and protect your personal information.",
   robots: { index: true, follow: true },
 };
 
@@ -25,7 +25,7 @@ export default function PrivacyPage() {
 
           <div className="mt-10 space-y-8 text-[0.95rem] text-ink-mid leading-relaxed">
             <p>
-              This policy explains what information The Lindley Team at Movement Mortgage
+              This policy explains what information The ChandlerLindley Team at Movement Mortgage
               (&ldquo;we,&rdquo; &ldquo;us&rdquo;) collects through thelindleyteam.com, how we use it, and the
               choices you have. It applies to this website; it doesn&apos;t cover the separate
               disclosures you&apos;ll receive once you apply for a loan through Movement Mortgage, LLC
@@ -97,7 +97,7 @@ export default function PrivacyPage() {
             <div>
               <h2 className="font-grotesk font-bold text-ink text-lg mb-2">Contact</h2>
               <p>
-                Questions about this policy: David Chandler or Bri Lindley, The Lindley Team at
+                Questions about this policy: David Chandler or Bri Lindley, The ChandlerLindley Team at
                 Movement Mortgage, 10135 SE Sunnyside Rd Ste 125, Clackamas OR 97015.
               </p>
             </div>

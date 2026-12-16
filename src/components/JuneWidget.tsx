@@ -1,6 +1,6 @@
 "use client";
 
-// ── June — The Lindley Team's website assistant ──────────────────────────────
+// ── June — The ChandlerLindley Team's website assistant ──────────────────────────────
 // Custom-branded voice-or-chat widget. "Talk to June" is the REAL GHL Voice AI
 // agent ("Voice Assistant - 1") talking live in-browser: GHL runs Voice AI on
 // Retell over LiveKit and hands the browser a LiveKit token from a public
@@ -356,7 +356,7 @@ export default function JuneWidget() {
             <span className="absolute -bottom-0.5 -right-0.5 h-2.5 w-2.5 rounded-full border-2 border-orange bg-lime" />
           </span>
           <span className="text-left leading-none">
-            <span className="mb-1 block text-[10px] font-bold uppercase tracking-[0.18em] opacity-80">The Lindley Team</span>
+            <span className="mb-1 block text-[10px] font-bold uppercase tracking-[0.18em] opacity-80">The ChandlerLindley Team</span>
             <span className="block text-[14.5px] font-semibold">Talk with June</span>
           </span>
         </button>
@@ -383,7 +383,7 @@ export default function JuneWidget() {
             </span>
             <div className="min-w-0 flex-1">
               <div className="font-serif text-lg italic leading-none text-ink">June</div>
-              <div className="mt-1.5 text-[11px] font-semibold uppercase tracking-[0.13em] text-ink-light">The Lindley Team · assistant</div>
+              <div className="mt-1.5 text-[11px] font-semibold uppercase tracking-[0.13em] text-ink-light">The ChandlerLindley Team · assistant</div>
             </div>
             <button onClick={() => setOpen(false)} aria-label="Close" className="rounded-lg p-1.5 text-ink-light hover:bg-shell hover:text-ink">
               {I.close()}
@@ -395,7 +395,7 @@ export default function JuneWidget() {
             {view === "choose" && (
               <>
                 <p className="mx-0.5 mb-4 font-serif text-[19px] leading-snug text-ink">
-                  Hi, I&rsquo;m June with <em className="italic text-orange">The Lindley Team.</em> How can I help?
+                  Hi, I&rsquo;m June with <em className="italic text-orange">The ChandlerLindley Team.</em> How can I help?
                 </p>
 
                 <div className="mb-2 mx-0.5 text-[10.5px] font-bold uppercase tracking-[0.18em] text-ink-light">Chat with me now</div>
@@ -420,7 +420,7 @@ export default function JuneWidget() {
           {/* footer */}
           <div className="flex-none border-t border-border px-4 py-2.5">
             <p className="text-center text-[10.5px] leading-snug text-ink-light">
-              <span className="font-semibold text-ink-mid">The Lindley Team at Movement Mortgage</span> · NMLS #39179 · Not a commitment to lend. Terms and restrictions apply.
+              <span className="font-semibold text-ink-mid">The ChandlerLindley Team at Movement Mortgage</span> · NMLS #39179 · Not a commitment to lend. Terms and restrictions apply.
             </p>
           </div>
 

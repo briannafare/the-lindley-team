@@ -819,7 +819,7 @@ function FullCalculator(c: ReturnType<typeof useCalculator>) {
           This calculator provides estimates for informational purposes only.
           Actual rates, payments, and terms may vary. Mortgage insurance rates
           are based on Arch MI rate cards and may not reflect your exact
-          scenario. Contact The Lindley Team for a personalized quote.
+          scenario. Contact The ChandlerLindley Team for a personalized quote.
         </p>
       </div>
     </div>
