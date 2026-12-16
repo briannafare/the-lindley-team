@@ -8,7 +8,7 @@ import { sanityFetch } from "@/sanity/lib/fetch";
 import { postsQuery } from "@/sanity/lib/queries";
 
 export const metadata: Metadata = {
-  title: "The Journal | Portland Mortgage Insights | The Lindley Team",
+  title: "Portland Mortgage Blog & Guides",
   description:
     "Mortgage education, Portland market insights, and neighborhood deep-dives. Written by Bri Lindley — Mortgage Loan Officer, NMLS #1367416. Real information for Portland buyers.",
 };
@@ -73,6 +73,7 @@ export default async function BlogPage() {
         <section className="pt-40 pb-20 relative overflow-hidden">
           <div className="max-w-[1400px] mx-auto px-6 lg:px-10">
             <h1 className="font-serif text-[clamp(3rem,8vw,6rem)] font-semibold leading-[0.92] tracking-[-0.03em] mb-6">
+              <span className="block font-sans not-italic text-[0.72rem] font-bold tracking-[0.2em] uppercase text-ink-light leading-normal mb-4">Portland mortgage blog and guides</span>
               The<br />
               <em className="italic font-medium text-orange">Journal</em>
             </h1>

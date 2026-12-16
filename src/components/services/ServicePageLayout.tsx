@@ -3,6 +3,8 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ServiceData } from "@/lib/services";
+import RelatedLinks from "@/components/RelatedLinks";
+import { SERVICE_RELATED } from "@/lib/related-links";
 
 function FAQSchema({ faqs }: { faqs: ServiceData["faqs"] }) {
   const schema = {
@@ -33,7 +35,7 @@ function ServiceSchema({ service }: { service: ServiceData }) {
     description: service.description,
     provider: {
       "@type": "Organization",
-      name: "The Lindley Team at Movement Mortgage",
+      name: "The ChandlerLindley Team at Movement Mortgage",
       employee: [
         { "@type": "Person", name: "David Chandler", jobTitle: "Mortgage Loan Officer", identifier: "NMLS #265974" },
         { "@type": "Person", name: "Bri Lindley", jobTitle: "Mortgage Loan Officer", identifier: "NMLS #1367416" },
@@ -51,6 +53,15 @@ function ServiceSchema({ service }: { service: ServiceData }) {
     />
   );
 }
+
+// The headline carries the place (or the borrower) so the page's main heading matches
+// what people search; the loan name stays the big display type (SEO review, 2026-12-16).
+const H1_WHERE: Record<string, string> = {
+  usda: "in Oregon & Southwest Washington",
+  "bank-statement": "for self-employed borrowers in Oregon",
+  dscr: "for rental property in Oregon",
+  "down-payment-assistance": "in Oregon & Washington",
+};
 
 export default function ServicePageLayout({
   service,
@@ -89,6 +100,9 @@ export default function ServicePageLayout({
                     <span key={i}>{word} </span>
                   )
                 )}
+                <span className="block font-sans text-[0.78rem] font-bold tracking-[0.2em] uppercase text-ink-light leading-normal mt-4">
+                  {H1_WHERE[service.slug] ?? "in Portland, Oregon"}
+                </span>
               </h1>
               <p className="text-lg text-ink-mid font-normal leading-relaxed max-w-[600px]">
                 {service.tagline}
@@ -319,6 +333,8 @@ export default function ServicePageLayout({
       {beforeCta}
 
       {/* CTA */}
+      <RelatedLinks links={SERVICE_RELATED[service.slug]} />
+
       <section className="py-20 bg-yellow text-center">
         <div className="max-w-[1400px] mx-auto px-6 lg:px-10">
           <h2 className="font-display text-[clamp(2rem,5vw,3.5rem)] font-extrabold leading-tight text-ink mb-4">

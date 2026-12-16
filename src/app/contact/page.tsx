@@ -5,9 +5,9 @@ import ContactForm from "@/components/ContactForm";
 import BookingCalendar from "@/components/BookingCalendar";
 
 export const metadata: Metadata = {
-  title: "Contact The Lindley Team | Portland Mortgage | NMLS #1367416",
+  title: "Contact Us | Portland Mortgage Lender",
   description:
-    "Reach Bri Lindley at The Lindley Team. Call, email, or schedule a time to talk — no sales pressure, no scripts. Portland mortgage lender licensed in OR, WA & AZ.",
+    "Reach Bri Lindley at The ChandlerLindley Team. Call, email, or schedule a time to talk — no sales pressure, no scripts. Portland mortgage lender licensed in OR, WA & AZ.",
 };
 
 export default function ContactPage() {
@@ -20,6 +20,7 @@ export default function ContactPage() {
         <section className="pt-[clamp(36px,6vh,72px)] pb-[clamp(80px,10vw,144px)] relative overflow-hidden">
           <div className="max-w-[1400px] mx-auto px-6 lg:px-10">
             <h1 className="font-serif text-[clamp(3rem,8vw,6rem)] font-semibold leading-[0.92] tracking-[-0.03em] mb-6">
+              <span className="block font-sans not-italic text-[0.72rem] font-bold tracking-[0.2em] uppercase text-ink-light leading-normal mb-4">Contact a Portland mortgage lender</span>
               Let&apos;s<br />
               <em className="italic font-medium text-orange">Talk</em>
             </h1>
@@ -216,7 +217,7 @@ export default function ContactPage() {
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="The Lindley Team office location"
+                  title="The ChandlerLindley Team office location"
                 />
               </div>
             </div>

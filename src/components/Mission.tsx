@@ -41,7 +41,7 @@ export default function Mission() {
     <section ref={sectionRef} className="py-32 text-center border-b border-border">
       <div className="max-w-[1400px] mx-auto px-6 lg:px-10">
         <p className="mission-text font-display text-[clamp(1.5rem,2.5vw,2.2rem)] font-medium leading-[1.45] text-ink max-w-[850px] mx-auto">
-          The Lindley Team connects you with{" "}
+          The ChandlerLindley Team connects you with{" "}
           <span className="mission-script font-script font-normal text-orange text-[1.35em] inline-block">
             the right financing
           </span>{" "}

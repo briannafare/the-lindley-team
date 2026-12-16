@@ -121,9 +121,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "refinance"],
     adjacentNeighborhoods: ["woodstock", "montavilla", "richmond"],
     seo: {
-      title: "Buying a Home in Mt. Scott-Arleta, Portland OR | The Lindley Team",
+      title: "Buying a Home in Mt. Scott-Arleta, Portland OR",
       description:
-        "Real talk on Mt. Scott-Arleta real estate: home prices, schools, walkability, and what buyers should know. David & Bri, The Lindley Team at Movement Mortgage — NMLS #1367416 / #265974.",
+        "Real talk on Mt. Scott-Arleta real estate: how home prices compare, schools, walkability, and what buyers should know. David & Bri, The ChandlerLindley Team at Movement Mortgage — NMLS #1367416 / #265974.",
     },
   },
 
@@ -202,7 +202,7 @@ export const neighborhoods: NeighborhoodData[] = [
     adjacentNeighborhoods: ["woodstock", "eastmoreland", "buckman"],
     image: "/img/hood-sellwood.webp",
     seo: {
-      title: "Buying a Home in Sellwood-Moreland, Portland OR | The Lindley Team",
+      title: "Buying a Home in Sellwood-Moreland, Portland OR",
       description:
         "Real talk on Sellwood-Moreland real estate: what buyers should know about the housing stock, schools, the Sellwood Bridge commute, and getting an offer accepted. Bri Lindley, NMLS #1367416.",
     },
@@ -265,7 +265,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "jumbo"],
     adjacentNeighborhoods: ["sellwood-moreland", "irvington", "alberta-arts"],
     seo: {
-      title: "Buying a Home in Buckman, Portland OR | The Lindley Team",
+      title: "Buying a Home in Buckman, Portland OR",
       description:
         "Buckman real estate: Ladd's Addition prices, walkability, commute, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
@@ -330,9 +330,9 @@ export const neighborhoods: NeighborhoodData[] = [
     adjacentNeighborhoods: ["irvington", "buckman", "st-johns"],
     image: "/img/hood-alberta.webp",
     seo: {
-      title: "Buying a Home in Alberta Arts District, Portland OR | The Lindley Team",
+      title: "Buying a Home in Alberta Arts District, Portland OR",
       description:
-        "Alberta Arts District real estate: home prices, Last Thursday, commute, and what buyers should know. Bri Lindley, NMLS #1367416.",
+        "Alberta Arts District real estate: how home prices compare, Last Thursday, commute, and what buyers should know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -394,7 +394,7 @@ export const neighborhoods: NeighborhoodData[] = [
     adjacentNeighborhoods: ["buckman", "irvington", "st-johns"],
     image: "/img/hood-pearl.webp",
     seo: {
-      title: "Buying a Condo in the Pearl District, Portland OR | The Lindley Team",
+      title: "Buying a Condo in the Pearl District, Portland OR",
       description:
         "Pearl District condo prices, HOA fees, walkability, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
@@ -459,9 +459,9 @@ export const neighborhoods: NeighborhoodData[] = [
     adjacentNeighborhoods: ["alberta-arts", "buckman", "laurelhurst"],
     image: "/img/hood-irvington.webp",
     seo: {
-      title: "Buying a Home in Irvington, Portland OR | The Lindley Team",
+      title: "Buying a Home in Irvington, Portland OR",
       description:
-        "Irvington real estate: home prices, school quality, Victorian homes, and what buyers should know. Bri Lindley, NMLS #1367416.",
+        "Irvington real estate: how home prices compare, school quality, Victorian homes, and what buyers should know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -523,7 +523,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "jumbo", "refinance"],
     adjacentNeighborhoods: ["sellwood-moreland", "woodstock", "buckman"],
     seo: {
-      title: "Buying a Home in Eastmoreland, Portland OR | The Lindley Team",
+      title: "Buying a Home in Eastmoreland, Portland OR",
       description:
         "Eastmoreland real estate: Tudor Revivals, large lots, Crystal Springs Garden, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
@@ -584,9 +584,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "jumbo", "refinance"],
     adjacentNeighborhoods: ["irvington", "eastmoreland", "woodstock"],
     seo: {
-      title: "Buying a Home in Laurelhurst, Portland OR | The Lindley Team",
+      title: "Buying a Home in Laurelhurst, Portland OR",
       description:
-        "Laurelhurst real estate: home prices, the park, school quality, and what buyers need to know. Bri Lindley, NMLS #1367416.",
+        "Laurelhurst real estate: how home prices compare, the park, school quality, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -648,9 +648,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "refinance"],
     adjacentNeighborhoods: ["eastmoreland", "sellwood-moreland", "laurelhurst"],
     seo: {
-      title: "Buying a Home in Woodstock, Portland OR | The Lindley Team",
+      title: "Buying a Home in Woodstock, Portland OR",
       description:
-        "Woodstock real estate: affordable SE Portland, Reed College proximity, home prices, and what buyers need to know. Bri Lindley, NMLS #1367416.",
+        "Woodstock real estate: affordable SE Portland, Reed College proximity, how home prices compare, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -713,9 +713,9 @@ export const neighborhoods: NeighborhoodData[] = [
     adjacentNeighborhoods: ["alberta-arts", "kenton", "woodstock"],
     image: "/img/hood-stjohns.webp",
     seo: {
-      title: "Buying a Home in St. Johns, Portland OR | The Lindley Team",
+      title: "Buying a Home in St. Johns, Portland OR",
       description:
-        "St. Johns real estate: Cathedral Park, N Lombard, home prices, and what first-time buyers need to know. Bri Lindley, NMLS #1367416.",
+        "St. Johns real estate: Cathedral Park, N Lombard, how home prices compare, and what first-time buyers need to know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -778,9 +778,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "investment"],
     adjacentNeighborhoods: ["st-johns", "alberta-arts", "woodstock"],
     seo: {
-      title: "Buying a Home in Kenton, Portland OR | The Lindley Team",
+      title: "Buying a Home in Kenton, Portland OR",
       description:
-        "Kenton real estate: affordable Portland with MAX access, home prices, and what first-time buyers need to know. Bri Lindley, NMLS #1367416.",
+        "Kenton real estate: affordable Portland with MAX access, how home prices compare, and what first-time buyers need to know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -846,9 +846,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "jumbo", "refinance", "heloc"],
     adjacentNeighborhoods: ["alameda", "rose-city-park", "hollywood", "irvington"],
     seo: {
-      title: "Buying a Home in Beaumont-Wilshire, Portland OR | The Lindley Team",
+      title: "Buying a Home in Beaumont-Wilshire, Portland OR",
       description:
-        "Honest guide to Beaumont-Wilshire real estate: home prices, schools, Grant High, and what buyers actually need to know. The Lindley Team, Portland mortgage lenders.",
+        "Honest guide to Beaumont-Wilshire real estate: home prices, schools, Grant High, and what buyers actually need to know. The ChandlerLindley Team, Portland mortgage lenders.",
     },
   },
 
@@ -911,9 +911,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "jumbo", "heloc", "refinance"],
     adjacentNeighborhoods: ["beaumont-wilshire", "rose-city-park", "irvington", "hollywood"],
     seo: {
-      title: "Buying a Home in Alameda, Portland OR | The Lindley Team",
+      title: "Buying a Home in Alameda, Portland OR",
       description:
-        "Alameda real estate guide: hilltop Craftsmans, mountain views, Alameda Elementary, and what jumbo buyers need to know. The Lindley Team, Portland mortgage lenders.",
+        "Alameda real estate guide: hilltop Craftsmans, mountain views, Alameda Elementary, and what jumbo buyers need to know. The ChandlerLindley Team, Portland mortgage lenders.",
     },
   },
 
@@ -976,9 +976,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "refinance"],
     adjacentNeighborhoods: ["beaumont-wilshire", "hollywood", "alameda", "sabin"],
     seo: {
-      title: "Buying a Home in Rose City Park, Portland OR | The Lindley Team",
+      title: "Buying a Home in Rose City Park, Portland OR",
       description:
-        "Rose City Park real estate: bungalows near the golf course, MAX access, and better prices than adjacent neighborhoods. The Lindley Team, Portland mortgage lenders.",
+        "Rose City Park real estate: bungalows near the golf course, MAX access, and better prices than adjacent neighborhoods. The ChandlerLindley Team, Portland mortgage lenders.",
     },
   },
 
@@ -1041,9 +1041,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "refinance", "divorce-lending"],
     adjacentNeighborhoods: ["beaumont-wilshire", "rose-city-park", "sabin", "laurelhurst"],
     seo: {
-      title: "Buying a Home in Hollywood District, Portland OR | The Lindley Team",
+      title: "Buying a Home in Hollywood District, Portland OR",
       description:
-        "Hollywood District real estate: MAX access, Sandy Blvd, and honest home prices. What buyers need to know before purchasing in NE Portland's transit hub. The Lindley Team.",
+        "Hollywood District real estate: MAX access, Sandy Blvd, and how home prices compare. What buyers need to know before purchasing in NE Portland's transit hub. The ChandlerLindley Team.",
     },
   },
 
@@ -1107,9 +1107,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "refinance", "heloc", "cash-out"],
     adjacentNeighborhoods: ["alberta-arts", "rose-city-park", "hollywood", "cully", "irvington"],
     seo: {
-      title: "Buying a Home in Sabin, Portland OR | The Lindley Team",
+      title: "Buying a Home in Sabin, Portland OR",
       description:
-        "Sabin neighborhood real estate: bungalows near Alberta, community garden, and honest school info. What buyers need to know. The Lindley Team, Portland mortgage lenders.",
+        "Sabin neighborhood real estate: bungalows near Alberta, community garden, and honest school info. What buyers need to know. The ChandlerLindley Team, Portland mortgage lenders.",
     },
   },
 
@@ -1179,9 +1179,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "va", "investment", "refinance"],
     adjacentNeighborhoods: ["sabin", "alberta-arts", "kenton", "rose-city-park", "hollywood"],
     seo: {
-      title: "Buying a Home in Cully, Portland OR | The Lindley Team",
+      title: "Buying a Home in Cully, Portland OR",
       description:
-        "Cully neighborhood real estate: Portland's largest and most affordable inner NE neighborhood. Honest guide to prices, blocks, schools, and what buyers need to know. The Lindley Team.",
+        "Cully neighborhood real estate: Portland's largest and most affordable inner NE neighborhood. Honest guide to prices, blocks, schools, and what buyers need to know. The ChandlerLindley Team.",
     },
   },
 
@@ -1247,7 +1247,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "refinance", "heloc"],
     adjacentNeighborhoods: ["richmond", "buckman", "mount-tabor", "laurelhurst"],
     seo: {
-      title: "Buying a Home in Sunnyside, Portland OR | The Lindley Team",
+      title: "Buying a Home in Sunnyside, Portland OR",
       description:
         "Honest guide to Sunnyside Portland real estate: home prices, walkability, schools, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
@@ -1315,9 +1315,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "refinance", "heloc", "investment"],
     adjacentNeighborhoods: ["sunnyside", "mount-tabor", "woodstock", "creston-kenilworth", "buckman"],
     seo: {
-      title: "Buying a Home in Richmond, Portland OR | The Lindley Team",
+      title: "Buying a Home in Richmond, Portland OR",
       description:
-        "Honest guide to Richmond Portland real estate: home prices, the Division Street food scene, schools, and what buyers should know. Bri Lindley, NMLS #1367416.",
+        "Honest guide to Richmond Portland real estate: how home prices compare, the Division Street food scene, schools, and what buyers should know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -1379,9 +1379,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "jumbo", "heloc", "refinance", "cash-out"],
     adjacentNeighborhoods: ["sunnyside", "richmond", "montavilla", "laurelhurst"],
     seo: {
-      title: "Buying a Home in Mount Tabor, Portland OR | The Lindley Team",
+      title: "Buying a Home in Mount Tabor, Portland OR",
       description:
-        "Honest guide to Mount Tabor Portland real estate: home prices, the park, schools, and what buyers need to know. Bri Lindley, NMLS #1367416.",
+        "Honest guide to Mount Tabor Portland real estate: how home prices compare, the park, schools, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -1443,9 +1443,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "investment", "refinance"],
     adjacentNeighborhoods: ["mount-tabor", "foster-powell", "lents", "richmond"],
     seo: {
-      title: "Buying a Home in Montavilla, Portland OR | The Lindley Team",
+      title: "Buying a Home in Montavilla, Portland OR",
       description:
-        "Honest guide to Montavilla Portland real estate: affordable outer SE, home prices, schools, and what buyers need to know. Bri Lindley, NMLS #1367416.",
+        "Honest guide to Montavilla Portland real estate: affordable outer SE, how home prices compare, schools, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -1511,9 +1511,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "refinance", "cash-out", "heloc"],
     adjacentNeighborhoods: ["richmond", "woodstock", "creston-kenilworth", "lents", "montavilla"],
     seo: {
-      title: "Buying a Home in Foster-Powell, Portland OR | The Lindley Team",
+      title: "Buying a Home in Foster-Powell, Portland OR",
       description:
-        "Honest guide to Foster-Powell Portland real estate: home prices, the Foster Road scene, schools, and what buyers should know. Bri Lindley, NMLS #1367416.",
+        "Honest guide to Foster-Powell Portland real estate: how home prices compare, the Foster Road scene, schools, and what buyers should know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -1575,7 +1575,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "refinance", "investment"],
     adjacentNeighborhoods: ["sellwood-moreland", "buckman", "foster-powell", "brentwood-darlington"],
     seo: {
-      title: "Buying a Home in Brooklyn, Portland OR | The Lindley Team",
+      title: "Buying a Home in Brooklyn, Portland OR",
       description:
         "Honest guide to Brooklyn Portland real estate: underpriced SE homes, train noise trade-offs, Springwater access, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
@@ -1644,7 +1644,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "investment"],
     adjacentNeighborhoods: ["alberta-arts", "concordia", "kenton", "irvington"],
     seo: {
-      title: "Buying a Home in Concordia, Portland OR | The Lindley Team",
+      title: "Buying a Home in Concordia, Portland OR",
       description:
         "Real talk on Concordia real estate: home prices near Alberta Arts District, schools, commute, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
@@ -1733,9 +1733,9 @@ export const neighborhoods: NeighborhoodData[] = [
       "lents",
     ],
     seo: {
-      title: "Buying a Home in Creston-Kenilworth, Portland OR | The Lindley Team",
+      title: "Buying a Home in Creston-Kenilworth, Portland OR",
       description:
-        "Honest guide to Creston-Kenilworth real estate: home prices, Creston Park, schools, and commute. Bri Lindley, NMLS #1367416.",
+        "Honest guide to Creston-Kenilworth real estate: how home prices compare, Creston Park, schools, and commute. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -1827,7 +1827,7 @@ export const neighborhoods: NeighborhoodData[] = [
       "reed",
     ],
     seo: {
-      title: "Buying a Home in Lents, Portland OR | The Lindley Team",
+      title: "Buying a Home in Lents, Portland OR",
       description:
         "Honest guide to Lents real estate: Portland's most affordable inner SE neighborhood with MAX access. Prices, schools, and investment picture. Bri Lindley, NMLS #1367416.",
     },
@@ -1929,9 +1929,9 @@ export const neighborhoods: NeighborhoodData[] = [
       "lents",
     ],
     seo: {
-      title: "Buying a Home in Reed, Portland OR | The Lindley Team",
+      title: "Buying a Home in Reed, Portland OR",
       description:
-        "Guide to the Reed neighborhood in SE Portland: home prices, Reed College campus access, schools, and what buyers need to know. Bri Lindley, NMLS #1367416.",
+        "Guide to the Reed neighborhood in SE Portland: how home prices compare, Reed College campus access, schools, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -2029,9 +2029,9 @@ export const neighborhoods: NeighborhoodData[] = [
       "creston-kenilworth",
     ],
     seo: {
-      title: "Buying a Home in Brentwood-Darlington, Portland OR | The Lindley Team",
+      title: "Buying a Home in Brentwood-Darlington, Portland OR",
       description:
-        "Honest guide to Brentwood-Darlington real estate: Portland's most affordable outer SE neighborhood, home prices, schools, and trade-offs. Bri Lindley, NMLS #1367416.",
+        "Honest guide to Brentwood-Darlington real estate: Portland's most affordable outer SE neighborhood, how home prices compare, schools, and trade-offs. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -2102,7 +2102,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "refinance", "fha", "heloc"],
     adjacentNeighborhoods: ["hillsdale", "goose-hollow", "nob-hill"],
     seo: {
-      title: "Buying a Home in Multnomah Village, Portland OR | The Lindley Team",
+      title: "Buying a Home in Multnomah Village, Portland OR",
       description:
         "Multnomah Village real estate: Gabriel Park, Annie Bloom's Books, home prices, and what SW Portland buyers need to know. Bri Lindley, NMLS #1367416.",
     },
@@ -2173,9 +2173,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "heloc", "refinance"],
     adjacentNeighborhoods: ["multnomah-village", "goose-hollow", "nob-hill"],
     seo: {
-      title: "Buying a Home in Hillsdale, Portland OR | The Lindley Team",
+      title: "Buying a Home in Hillsdale, Portland OR",
       description:
-        "Hillsdale real estate: Ida B. Wells-Barnett High School, town center, home prices, and what SW Portland buyers should know. Bri Lindley, NMLS #1367416.",
+        "Hillsdale real estate: Ida B. Wells-Barnett High School, town center, how home prices compare, and what SW Portland buyers should know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -2243,7 +2243,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "jumbo", "refinance", "heloc"],
     adjacentNeighborhoods: ["slabtown", "pearl-district", "goose-hollow"],
     seo: {
-      title: "Buying a Home in Nob Hill (NW 23rd), Portland OR | The Lindley Team",
+      title: "Buying a Home in Nob Hill (NW 23rd), Portland OR",
       description:
         "Nob Hill real estate: Victorian homes, NW 23rd walkability, Forest Park access, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
@@ -2312,7 +2312,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "jumbo", "refinance"],
     adjacentNeighborhoods: ["nob-hill", "pearl-district", "goose-hollow"],
     seo: {
-      title: "Buying a Condo in Slabtown, Portland OR | The Lindley Team",
+      title: "Buying a Condo in Slabtown, Portland OR",
       description:
         "Slabtown real estate: NW Portland condos, MAX access, walkability, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
@@ -2383,7 +2383,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "jumbo", "refinance"],
     adjacentNeighborhoods: ["nob-hill", "slabtown", "pearl-district", "multnomah-village"],
     seo: {
-      title: "Buying a Home in Goose Hollow, Portland OR | The Lindley Team",
+      title: "Buying a Home in Goose Hollow, Portland OR",
       description:
         "Goose Hollow real estate: Providence Park, MAX access, Lincoln High IB program, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
@@ -2447,7 +2447,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "refinance", "fha"],
     adjacentNeighborhoods: ["piedmont", "humboldt", "boise-eliot", "arbor-lodge"],
     seo: {
-      title: "Buying a Home in Overlook, Portland OR | The Lindley Team",
+      title: "Buying a Home in Overlook, Portland OR",
       description:
         "Overlook real estate: Willamette bluff views, Interstate MAX access, home prices, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
@@ -2511,9 +2511,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "refinance"],
     adjacentNeighborhoods: ["overlook", "kenton", "arbor-lodge", "humboldt"],
     seo: {
-      title: "Buying a Home in Piedmont, Portland OR | The Lindley Team",
+      title: "Buying a Home in Piedmont, Portland OR",
       description:
-        "Piedmont real estate: Ainsworth Elementary, affordable North Portland bungalows, home prices, and what buyers need to know. Bri Lindley, NMLS #1367416.",
+        "Piedmont real estate: Ainsworth Elementary, affordable North Portland bungalows, how home prices compare, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -2576,9 +2576,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "va"],
     adjacentNeighborhoods: ["university-park", "st-johns", "kenton", "arbor-lodge"],
     seo: {
-      title: "Buying a Home in Portsmouth, Portland OR | The Lindley Team",
+      title: "Buying a Home in Portsmouth, Portland OR",
       description:
-        "Portsmouth real estate: affordable North Portland, University of Portland proximity, home prices, and what buyers need to know. Bri Lindley, NMLS #1367416.",
+        "Portsmouth real estate: affordable North Portland, University of Portland proximity, how home prices compare, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -2641,9 +2641,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "refinance", "fha"],
     adjacentNeighborhoods: ["portsmouth", "st-johns", "overlook"],
     seo: {
-      title: "Buying a Home in University Park, Portland OR | The Lindley Team",
+      title: "Buying a Home in University Park, Portland OR",
       description:
-        "University Park real estate: Willamette bluff views, University of Portland proximity, home prices, and what buyers need to know. Bri Lindley, NMLS #1367416.",
+        "University Park real estate: Willamette bluff views, University of Portland proximity, how home prices compare, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -2705,9 +2705,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "investment"],
     adjacentNeighborhoods: ["humboldt", "overlook", "arbor-lodge", "piedmont"],
     seo: {
-      title: "Buying a Home in Boise-Eliot, Portland OR | The Lindley Team",
+      title: "Buying a Home in Boise-Eliot, Portland OR",
       description:
-        "Boise-Eliot real estate: N Mississippi Avenue, neighborhood history, home prices, and what buyers should know. Bri Lindley, NMLS #1367416.",
+        "Boise-Eliot real estate: N Mississippi Avenue, neighborhood history, how home prices compare, and what buyers should know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -2769,9 +2769,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "investment"],
     adjacentNeighborhoods: ["boise-eliot", "overlook", "piedmont", "arbor-lodge"],
     seo: {
-      title: "Buying a Home in Humboldt, Portland OR | The Lindley Team",
+      title: "Buying a Home in Humboldt, Portland OR",
       description:
-        "Humboldt real estate: N Williams bike corridor, North Portland bungalows, home prices, and what buyers need to know. Bri Lindley, NMLS #1367416.",
+        "Humboldt real estate: N Williams bike corridor, North Portland bungalows, how home prices compare, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -2833,7 +2833,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "investment"],
     adjacentNeighborhoods: ["piedmont", "humboldt", "overlook", "kenton", "portsmouth"],
     seo: {
-      title: "Buying a Home in Arbor Lodge, Portland OR | The Lindley Team",
+      title: "Buying a Home in Arbor Lodge, Portland OR",
       description:
         "Arbor Lodge real estate: Interstate MAX access, affordable North Portland bungalows, investor competition, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
@@ -2936,7 +2936,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "refinance", "heloc"],
     adjacentNeighborhoods: ["hillsboro", "tigard", "hillsdale", "multnomah-village"],
     seo: {
-      title: "Buying a Home in Beaverton, OR | The Lindley Team",
+      title: "Buying a Home in Beaverton, OR",
       description:
         "Honest Beaverton real estate guide: home prices, Intel commute, Beaverton School District, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
@@ -3042,9 +3042,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "va", "refinance"],
     adjacentNeighborhoods: ["beaverton", "cornelius", "forest-grove"],
     seo: {
-      title: "Buying a Home in Hillsboro, OR | The Lindley Team",
+      title: "Buying a Home in Hillsboro, OR",
       description:
-        "Real Hillsboro real estate guide: home prices, Intel commute, Hillsboro School District, and what buyers need to know. Bri Lindley, NMLS #1367416.",
+        "Real Hillsboro real estate guide: how home prices compare, Intel commute, Hillsboro School District, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -3149,9 +3149,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "refinance", "heloc", "fha", "cash-out"],
     adjacentNeighborhoods: ["beaverton", "tualatin", "lake-oswego", "hillsdale"],
     seo: {
-      title: "Buying a Home in Tigard, OR | The Lindley Team",
+      title: "Buying a Home in Tigard, OR",
       description:
-        "Tigard real estate guide: home prices, commute, Tigard-Tualatin School District, and what buyers need to know. Bri Lindley, NMLS #1367416.",
+        "Tigard real estate guide: how home prices compare, commute, Tigard-Tualatin School District, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -3245,9 +3245,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "refinance", "investment"],
     adjacentNeighborhoods: ["tigard", "sherwood", "wilsonville", "lake-oswego"],
     seo: {
-      title: "Buying a Home in Tualatin, OR | The Lindley Team",
+      title: "Buying a Home in Tualatin, OR",
       description:
-        "Tualatin real estate guide: home prices, schools, Tualatin Commons, and what south Washington County buyers need to know. Bri Lindley, NMLS #1367416.",
+        "Tualatin real estate guide: how home prices compare, schools, Tualatin Commons, and what south Washington County buyers need to know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -3314,7 +3314,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "refinance", "fha", "va", "jumbo"],
     adjacentNeighborhoods: ["tualatin", "tigard", "wilsonville"],
     seo: {
-      title: "Buying a Home in Sherwood, OR | The Lindley Team",
+      title: "Buying a Home in Sherwood, OR",
       description:
         "Sherwood, Oregon home prices, school district ratings, commute times, and what buyers need to know. Bri Lindley, NMLS #1367416, Movement Mortgage.",
     },
@@ -3382,9 +3382,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "refinance", "fha", "va", "jumbo", "heloc"],
     adjacentNeighborhoods: ["tualatin", "sherwood", "tigard"],
     seo: {
-      title: "Buying a Home in Wilsonville, OR | The Lindley Team",
+      title: "Buying a Home in Wilsonville, OR",
       description:
-        "Wilsonville, Oregon home prices, WES commuter rail access, West Linn-Wilsonville schools, and what buyers need to know. Bri Lindley, NMLS #1367416.",
+        "Buying in Wilsonville, Oregon: WES commuter rail access, West Linn-Wilsonville schools, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -3451,9 +3451,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "va", "refinance", "cash-out", "investment"],
     adjacentNeighborhoods: ["hillsboro", "cornelius"],
     seo: {
-      title: "Buying a Home in Forest Grove, OR | The Lindley Team",
+      title: "Buying a Home in Forest Grove, OR",
       description:
-        "Forest Grove, Oregon home prices, school district info, commute realities, and what buyers need to know. Bri Lindley, NMLS #1367416, Movement Mortgage.",
+        "Forest Grove, Oregon: how home prices compare, school district info, commute realities, and what buyers need to know. Bri Lindley, NMLS #1367416, Movement Mortgage.",
     },
   },
 
@@ -3518,9 +3518,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "va", "refinance", "investment"],
     adjacentNeighborhoods: ["hillsboro", "forest-grove"],
     seo: {
-      title: "Buying a Home in Cornelius, OR | The Lindley Team",
+      title: "Buying a Home in Cornelius, OR",
       description:
-        "Cornelius, Oregon home prices, Hillsboro school district, commute times, and what buyers need to know. Bri Lindley, NMLS #1367416, Movement Mortgage.",
+        "Cornelius, Oregon: how home prices compare, Hillsboro school district, commute times, and what buyers need to know. Bri Lindley, NMLS #1367416, Movement Mortgage.",
     },
   },
 
@@ -3587,7 +3587,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "jumbo", "refinance", "heloc", "cash-out"],
     adjacentNeighborhoods: ["west-linn", "milwaukie", "sellwood-moreland", "tualatin", "wilsonville"],
     seo: {
-      title: "Lake Oswego OR Homes & Mortgages | Bri Lindley, Movement Mortgage",
+      title: "Lake Oswego OR Homes & Mortgages",
       description:
         "Buying a home in Lake Oswego? Understand the lake access realities, school district, and price range before you shop. Bri Lindley, NMLS #1367416, Movement Mortgage.",
     },
@@ -3651,7 +3651,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "refinance", "jumbo", "fha", "heloc", "cash-out"],
     adjacentNeighborhoods: ["lake-oswego", "oregon-city", "tualatin", "wilsonville"],
     seo: {
-      title: "West Linn OR Homes & Mortgages | Bri Lindley, Movement Mortgage",
+      title: "West Linn OR Homes & Mortgages",
       description:
         "West Linn offers top-rated schools at a lower price point than Lake Oswego. Learn what buyers need to know about the neighborhoods, commute, and housing market. Bri Lindley, NMLS #1367416.",
     },
@@ -3714,7 +3714,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "va", "refinance", "cash-out", "investment"],
     adjacentNeighborhoods: ["west-linn", "milwaukie", "happy-valley", "canby", "wilsonville"],
     seo: {
-      title: "Oregon City OR Homes & Mortgages | Bri Lindley, Movement Mortgage",
+      title: "Oregon City OR Homes & Mortgages",
       description:
         "Oregon City offers real affordability in Clackamas County — historic neighborhoods, Willamette Falls, and a price point that opens doors for buyers priced out of Lake Oswego or West Linn. Bri Lindley, NMLS #1367416.",
     },
@@ -3778,7 +3778,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "refinance", "cash-out", "investment", "heloc"],
     adjacentNeighborhoods: ["sellwood-moreland", "eastmoreland", "woodstock", "oregon-city", "happy-valley", "lake-oswego"],
     seo: {
-      title: "Milwaukie OR Homes & Mortgages | Bri Lindley, Movement Mortgage",
+      title: "Milwaukie OR Homes & Mortgages",
       description:
         "Milwaukie has MAX light rail, the Springwater Corridor, and North Clackamas schools at a price point well below inner SE Portland. Learn what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
@@ -3842,7 +3842,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "refinance", "heloc", "cash-out", "investment"],
     adjacentNeighborhoods: ["milwaukie", "oregon-city", "west-linn", "canby"],
     seo: {
-      title: "Happy Valley OR Homes & Mortgages | Bri Lindley, Movement Mortgage",
+      title: "Happy Valley OR Homes & Mortgages",
       description:
         "Happy Valley is one of Oregon's fastest-growing cities — newer construction, North Clackamas schools, and Mt. Hood views. Learn what buyers need to know before they shop. Bri Lindley, NMLS #1367416.",
     },
@@ -3909,7 +3909,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "va", "refinance", "cash-out", "investment", "reverse-mortgage"],
     adjacentNeighborhoods: ["oregon-city", "happy-valley", "wilsonville", "west-linn"],
     seo: {
-      title: "Canby OR Homes & Mortgages | Bri Lindley, Movement Mortgage",
+      title: "Canby OR Homes & Mortgages",
       description:
         "Canby is a small city at the southern edge of the Portland metro — the Canby Ferry, working farms, and the lowest price point in Clackamas County. Bri Lindley, NMLS #1367416, Movement Mortgage.",
     },
@@ -3988,7 +3988,7 @@ export const neighborhoods: NeighborhoodData[] = [
     ],
     adjacentNeighborhoods: ["dundee", "mcminnville", "sherwood", "forest-grove", "tualatin"],
     seo: {
-      title: "Buying a Home in Newberg, OR | Mortgage Lender | The Lindley Team",
+      title: "Buying a Home in Newberg, OR | Mortgage Lender",
       description:
         "Newberg real estate and home loans with Bri Lindley at Movement Mortgage. Wine country access, George Fox University, honest 99W commute guidance. NMLS #1367416.",
     },
@@ -4067,7 +4067,7 @@ export const neighborhoods: NeighborhoodData[] = [
     ],
     adjacentNeighborhoods: ["carlton", "dundee", "newberg", "forest-grove"],
     seo: {
-      title: "Buying a Home in McMinnville, OR | Mortgage Lender | The Lindley Team",
+      title: "Buying a Home in McMinnville, OR | Mortgage Lender",
       description:
         "McMinnville home loans with Bri Lindley at Movement Mortgage. Yamhill County seat, Third Street dining, Evergreen Museum. Honest mortgage guidance for wine country buyers. NMLS #1367416.",
     },
@@ -4143,7 +4143,7 @@ export const neighborhoods: NeighborhoodData[] = [
     ],
     adjacentNeighborhoods: ["newberg", "mcminnville", "carlton", "sherwood"],
     seo: {
-      title: "Buying a Home in Dundee, OR | Mortgage Lender | The Lindley Team",
+      title: "Buying a Home in Dundee, OR | Mortgage Lender",
       description:
         "Dundee Hills real estate and home loans with Bri Lindley at Movement Mortgage. Yamhill County wine country, Domaine Drouhin, Sokol Blosser, vineyard financing specialists. NMLS #1367416.",
     },
@@ -4221,7 +4221,7 @@ export const neighborhoods: NeighborhoodData[] = [
     ],
     adjacentNeighborhoods: ["mcminnville", "dundee", "newberg", "forest-grove"],
     seo: {
-      title: "Buying a Home in Carlton, OR | Mortgage Lender | The Lindley Team",
+      title: "Buying a Home in Carlton, OR | Mortgage Lender",
       description:
         "Carlton, Oregon home loans with Bri Lindley at Movement Mortgage. Yamhill County wine country, Carlton Winemakers Studio, rural acreage financing. NMLS #1367416.",
     },
@@ -4288,7 +4288,7 @@ export const neighborhoods: NeighborhoodData[] = [
       },
       {
         q: "Can I use an Oregon mortgage lender if I'm buying in Washington?",
-        a: "Yes. Bri Lindley at The Lindley Team is licensed in both Oregon and Washington (NMLS #1367416). Many Portland-area buyers purchasing in Clark County prefer to work with a lender who already knows the market on both sides of the river.",
+        a: "Yes. Bri Lindley at The ChandlerLindley Team is licensed in both Oregon and Washington (NMLS #1367416). Many Portland-area buyers purchasing in Clark County prefer to work with a lender who already knows the market on both sides of the river.",
       },
       {
         q: "What are Vancouver's best neighborhoods?",
@@ -4299,7 +4299,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "refinance", "fha", "va", "heloc", "cash-out", "investment"],
     adjacentNeighborhoods: ["camas", "washougal", "battle-ground", "ridgefield"],
     seo: {
-      title: "Buying a Home in Vancouver WA | Clark County Mortgage | The Lindley Team",
+      title: "Buying a Home in Vancouver WA | Clark County Mortgage",
       description:
         "Vancouver WA home buying guide: prices, schools, bridge commute realities, and the income tax math. Bri Lindley, NMLS #1367416, licensed in WA.",
     },
@@ -4366,16 +4366,16 @@ export const neighborhoods: NeighborhoodData[] = [
       },
       {
         q: "Can an Oregon-based lender help me buy in Camas?",
-        a: "Yes. Bri Lindley at The Lindley Team holds a Washington state mortgage license (NMLS #1367416) and works with buyers across Clark County. If you're moving from Portland or working with Oregon-based agents, having a lender who knows both markets helps.",
+        a: "Yes. Bri Lindley at The ChandlerLindley Team holds a Washington state mortgage license (NMLS #1367416) and works with buyers across Clark County. If you're moving from Portland or working with Oregon-based agents, having a lender who knows both markets helps.",
       },
     ],
     testimonials: [],
     relatedServices: ["purchase", "refinance", "jumbo", "heloc", "cash-out", "investment"],
     adjacentNeighborhoods: ["vancouver-wa", "washougal", "battle-ground"],
     seo: {
-      title: "Buying a Home in Camas WA | Top-Rated Schools & Clark County Mortgage | The Lindley Team",
+      title: "Buying a Home in Camas WA | Top-Rated Schools & Clark County Mortgage",
       description:
-        "Camas WA home buying guide: school district rankings, home prices at Lacamas Lake, bridge commute realities. Bri Lindley, NMLS #1367416, licensed in WA.",
+        "Camas WA home buying guide: school district rankings, how home prices compare at Lacamas Lake, bridge commute realities. Bri Lindley, NMLS #1367416, licensed in WA.",
     },
   },
 
@@ -4442,9 +4442,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "refinance", "fha", "va", "heloc", "cash-out"],
     adjacentNeighborhoods: ["camas", "vancouver-wa"],
     seo: {
-      title: "Buying a Home in Washougal WA | Columbia Gorge & Clark County Mortgage | The Lindley Team",
+      title: "Buying a Home in Washougal WA | Columbia Gorge & Clark County Mortgage",
       description:
-        "Washougal WA home buying guide: home prices, Gorge access, Pendleton Mills, and the honest commute to Portland. Bri Lindley, NMLS #1367416, licensed in WA.",
+        "Washougal WA home buying guide: how home prices compare, Gorge access, Pendleton Mills, and the honest commute to Portland. Bri Lindley, NMLS #1367416, licensed in WA.",
     },
   },
 
@@ -4516,7 +4516,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "refinance", "fha", "va", "heloc", "investment", "cash-out"],
     adjacentNeighborhoods: ["vancouver-wa", "ridgefield"],
     seo: {
-      title: "Buying a Home in Battle Ground WA | Land & Affordability in Clark County | The Lindley Team",
+      title: "Buying a Home in Battle Ground WA | Land & Affordability in Clark County",
       description:
         "Battle Ground WA home buying guide: land, prices, schools, and the honest 45–75 minute Portland commute. Bri Lindley, NMLS #1367416, licensed in WA.",
     },
@@ -4589,7 +4589,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "refinance", "fha", "va", "heloc", "investment", "new-construction"],
     adjacentNeighborhoods: ["vancouver-wa", "battle-ground"],
     seo: {
-      title: "Buying a Home in Ridgefield WA | Wildlife Refuge & Fast-Growing Clark County | The Lindley Team",
+      title: "Buying a Home in Ridgefield WA | Wildlife Refuge & Fast-Growing Clark County",
       description:
         "Ridgefield WA home buying guide: new construction, school district ratings, wildlife refuge access, and the I-5 commute to Portland. Bri Lindley, NMLS #1367416, licensed in WA.",
     },
@@ -4693,7 +4693,7 @@ export const neighborhoods: NeighborhoodData[] = [
     ],
     seo: {
       title:
-        "Buying a Home in Forest Heights, Portland OR | The Lindley Team",
+        "Buying a Home in Forest Heights, Portland OR | The ChandlerLindley Team",
       description:
         "Forest Heights real estate: newer construction, Portland Public Schools, and a long car commute. Honest home prices and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
@@ -4802,7 +4802,7 @@ export const neighborhoods: NeighborhoodData[] = [
     ],
     seo: {
       title:
-        "Buying a Home in Beaverton-Hillsdale, Portland OR | The Lindley Team",
+        "Buying a Home in Beaverton-Hillsdale, Portland OR | The ChandlerLindley Team",
       description:
         "Beaverton-Hillsdale real estate: cross-jurisdiction addresses, school district quirks, and lower prices than nearby SW Portland. Bri Lindley, NMLS #1367416.",
     },
@@ -4911,7 +4911,7 @@ export const neighborhoods: NeighborhoodData[] = [
     ],
     seo: {
       title:
-        "Buying a Home in Raleigh Hills OR | The Lindley Team",
+        "Buying a Home in Raleigh Hills OR | The ChandlerLindley Team",
       description:
         "Raleigh Hills real estate: unincorporated Washington County taxes, Beaverton schools, and SW Portland proximity. What buyers need to verify before making an offer. Bri Lindley, NMLS #1367416.",
     },
@@ -5020,7 +5020,7 @@ export const neighborhoods: NeighborhoodData[] = [
     ],
     seo: {
       title:
-        "Buying a Home in Cedar Mill OR | The Lindley Team",
+        "Buying a Home in Cedar Mill OR | The ChandlerLindley Team",
       description:
         "Cedar Mill real estate: unincorporated Washington County, Beaverton School District, and 20 minutes from Portland. What buyers need to know. Bri Lindley, NMLS #1367416.",
     },
@@ -5134,7 +5134,7 @@ export const neighborhoods: NeighborhoodData[] = [
     ],
     seo: {
       title:
-        "Buying a Home in Cedar Hills OR | The Lindley Team",
+        "Buying a Home in Cedar Hills OR | The ChandlerLindley Team",
       description:
         "Cedar Hills real estate: MAX Blue Line access, Beaverton School District, and Washington County taxes. What buyers need to know. Bri Lindley, NMLS #1367416.",
     },
@@ -5244,7 +5244,7 @@ export const neighborhoods: NeighborhoodData[] = [
     ],
     seo: {
       title:
-        "Buying a Home in Bethany OR | The Lindley Team",
+        "Buying a Home in Bethany OR | The ChandlerLindley Team",
       description:
         "Bethany real estate: new construction, Beaverton School District, Intel proximity, and Washington County taxes. What buyers need to know. Bri Lindley, NMLS #1367416.",
     },
@@ -5312,7 +5312,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "refinance", "fha", "conventional", "jumbo", "investment"],
     adjacentNeighborhoods: ["tanasbourne", "hillsboro", "bethany", "aloha"],
     seo: {
-      title: "Orenco Station Hillsboro OR — Homes & Mortgage | The Lindley Team",
+      title: "Orenco Station Hillsboro OR — Homes & Mortgage",
       description:
         "Buying a home in Orenco Station? Bri Lindley (NMLS #1367416) helps buyers navigate Hillsboro's most walkable planned community — MAX access, Intel proximity, BSD schools. Get pre-approved today.",
     },
@@ -5376,7 +5376,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "refinance", "fha", "va", "investment", "cash-out"],
     adjacentNeighborhoods: ["orenco-station", "aloha", "beaverton", "hillsboro", "bethany"],
     seo: {
-      title: "Tanasbourne Hillsboro OR — Homes & Mortgage | The Lindley Team",
+      title: "Tanasbourne Hillsboro OR — Homes & Mortgage",
       description:
         "Buying in Tanasbourne? Bri Lindley (NMLS #1367416) helps buyers find the right loan for condos, townhomes, and single-family homes in Hillsboro's employment corridor. Pre-approvals from a local lender who knows Washington County.",
     },
@@ -5444,7 +5444,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "refinance", "jumbo", "cash-out", "heloc", "investment"],
     adjacentNeighborhoods: ["progress-ridge", "beaverton", "sherwood", "tigard"],
     seo: {
-      title: "Murrayhill Beaverton OR — Homes & Mortgage | The Lindley Team",
+      title: "Murrayhill Beaverton OR — Homes & Mortgage",
       description:
         "Buying in Murrayhill? Bri Lindley (NMLS #1367416) is a Beaverton-area mortgage lender specializing in SW Beaverton's master-planned communities. Mountainside High School feeder, BSD schools, family-oriented — get pre-approved today.",
     },
@@ -5512,7 +5512,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "refinance", "va", "fha", "jumbo", "heloc", "investment"],
     adjacentNeighborhoods: ["murrayhill", "beaverton", "tualatin", "sherwood", "tigard"],
     seo: {
-      title: "Progress Ridge Beaverton OR — Homes & Mortgage | The Lindley Team",
+      title: "Progress Ridge Beaverton OR — Homes & Mortgage",
       description:
         "Buying in Progress Ridge? Bri Lindley (NMLS #1367416) specializes in SW Beaverton new construction and 2010s homes. Mountainside High School feeder, New Seasons walkable retail, Beaverton School District. Get pre-approved today.",
     },
@@ -5580,7 +5580,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "va", "refinance", "cash-out", "reverse-mortgage", "divorce-lending"],
     adjacentNeighborhoods: ["beaverton", "hillsboro", "tanasbourne", "orenco-station", "cedar-mill"],
     seo: {
-      title: "Aloha OR — Homes & Mortgage | The Lindley Team",
+      title: "Aloha OR — Homes & Mortgage",
       description:
         "Buying a home in Aloha, Oregon? Bri Lindley (NMLS #1367416) helps first-time buyers and price-sensitive buyers navigate Washington County's most affordable market. FHA, VA, and conventional loans — local lender, fast close.",
     },
@@ -5648,7 +5648,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "va", "refinance", "investment"],
     adjacentNeighborhoods: ["oak-grove", "milwaukie", "oregon-city", "jennings-lodge", "west-linn"],
     seo: {
-      title: "Buying a Home in Gladstone, OR | The Lindley Team",
+      title: "Buying a Home in Gladstone, OR",
       description:
         "Honest guide to Gladstone real estate: home prices, schools, commute, and river access. Bri Lindley, mortgage lender serving Clackamas County. NMLS #1367416.",
     },
@@ -5716,9 +5716,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "refinance", "jumbo", "heloc", "fha"],
     adjacentNeighborhoods: ["lake-oswego", "west-linn", "oak-grove", "milwaukie"],
     seo: {
-      title: "Buying a Home in Lake Grove, Lake Oswego OR | The Lindley Team",
+      title: "Buying a Home in Lake Grove, Lake Oswego OR",
       description:
-        "Guide to Lake Grove real estate in Lake Oswego: home prices, Lakeridge schools, commute, and how it compares to the rest of LO. Bri Lindley, NMLS #1367416.",
+        "Guide to Lake Grove real estate in Lake Oswego: how home prices compare, Lakeridge schools, commute, and how it compares to the rest of LO. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -5784,9 +5784,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "va", "refinance", "investment", "cash-out"],
     adjacentNeighborhoods: ["milwaukie", "jennings-lodge", "lake-grove", "lake-oswego", "sellwood-moreland"],
     seo: {
-      title: "Buying a Home in Oak Grove, OR | The Lindley Team",
+      title: "Buying a Home in Oak Grove, OR",
       description:
-        "Oak Grove real estate guide: home prices, North Clackamas schools, Springwater trail access, and what buyers need to know. Bri Lindley, NMLS #1367416.",
+        "Oak Grove real estate guide: how home prices compare, North Clackamas schools, Springwater trail access, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -5852,9 +5852,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "refinance", "cash-out", "investment", "heloc"],
     adjacentNeighborhoods: ["oak-grove", "milwaukie", "oregon-city", "gladstone", "west-linn"],
     seo: {
-      title: "Buying a Home in Jennings Lodge, OR | The Lindley Team",
+      title: "Buying a Home in Jennings Lodge, OR",
       description:
-        "Jennings Lodge real estate: Willamette River bluff views, home prices, North Clackamas schools, and what buyers need to know. Bri Lindley, NMLS #1367416.",
+        "Jennings Lodge real estate: Willamette River bluff views, how home prices compare, North Clackamas schools, and what buyers need to know. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -5920,9 +5920,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "jumbo", "refinance", "heloc", "fha", "va"],
     adjacentNeighborhoods: ["hillsdale", "multnomah-village", "forest-heights", "eastmoreland"],
     seo: {
-      title: "Buying a Home in West Haven-Sylvan, Portland OR | The Lindley Team",
+      title: "Buying a Home in West Haven-Sylvan, Portland OR",
       description:
-        "West Haven-Sylvan real estate guide: home prices, Lincoln High schools, Washington Park access, and West Hills commute. Bri Lindley, NMLS #1367416.",
+        "West Haven-Sylvan real estate guide: how home prices compare, Lincoln High schools, Washington Park access, and West Hills commute. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -5991,9 +5991,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "jumbo", "refinance", "heloc", "cash-out", "reverse-mortgage"],
     adjacentNeighborhoods: ["forest-heights", "west-haven-sylvan", "hillsdale", "multnomah-village"],
     seo: {
-      title: "Buying a Home on Skyline, Portland OR | The Lindley Team",
+      title: "Buying a Home on Skyline, Portland OR",
       description:
-        "Skyline Portland real estate: ridge properties, Forest Park access, home prices, and what buyers need to know about this unusual corner of Portland city limits. Bri Lindley, NMLS #1367416.",
+        "Skyline Portland real estate: ridge properties, Forest Park access, how home prices compare, and what buyers need to know about this unusual corner of Portland city limits. Bri Lindley, NMLS #1367416.",
     },
   },
 
@@ -6053,7 +6053,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "refinance", "jumbo", "va", "fha", "heloc", "cash-out"],
     adjacentNeighborhoods: ["felida", "hazel-dell", "battle-ground", "ridgefield", "vancouver-wa"],
     seo: {
-      title: "Buying a Home in Salmon Creek, Vancouver WA | The Lindley Team",
+      title: "Buying a Home in Salmon Creek, Vancouver WA",
       description:
         "Real talk on Salmon Creek real estate: home prices, schools, the I-5 commute, and what Portland-area buyers need to know. Bri Lindley, NMLS #1367416, licensed in WA.",
     },
@@ -6115,9 +6115,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "jumbo", "refinance", "heloc", "cash-out", "investment"],
     adjacentNeighborhoods: ["salmon-creek", "hazel-dell", "ridgefield", "vancouver-wa"],
     seo: {
-      title: "Buying a Home in Felida, Vancouver WA | The Lindley Team",
+      title: "Buying a Home in Felida, Vancouver WA",
       description:
-        "Real talk on Felida real estate: large lots, home prices, commute to Portland, and what buyers need to know. Bri Lindley, NMLS #1367416, licensed in WA.",
+        "Real talk on Felida real estate: large lots, how home prices compare, commute to Portland, and what buyers need to know. Bri Lindley, NMLS #1367416, licensed in WA.",
     },
   },
 
@@ -6181,9 +6181,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "va", "refinance", "cash-out"],
     adjacentNeighborhoods: ["salmon-creek", "felida", "vancouver-wa", "orchards"],
     seo: {
-      title: "Buying a Home in Hazel Dell, Vancouver WA | The Lindley Team",
+      title: "Buying a Home in Hazel Dell, Vancouver WA",
       description:
-        "Real talk on Hazel Dell real estate: Clark County's most affordable North Vancouver community, home prices, schools, and commute. Bri Lindley, NMLS #1367416, licensed in WA.",
+        "Real talk on Hazel Dell real estate: Clark County's most affordable North Vancouver community, how home prices compare, schools, and commute. Bri Lindley, NMLS #1367416, licensed in WA.",
     },
   },
 
@@ -6247,9 +6247,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "va", "refinance", "heloc", "cash-out", "investment"],
     adjacentNeighborhoods: ["cascade-park", "hazel-dell", "vancouver-wa", "camas"],
     seo: {
-      title: "Buying a Home in Orchards, Vancouver WA | The Lindley Team",
+      title: "Buying a Home in Orchards, Vancouver WA",
       description:
-        "Real talk on Orchards real estate: home prices, schools, I-205 commute, and what East Vancouver buyers need to know. Bri Lindley, NMLS #1367416, licensed in WA.",
+        "Real talk on Orchards real estate: how home prices compare, schools, I-205 commute, and what East Vancouver buyers need to know. Bri Lindley, NMLS #1367416, licensed in WA.",
     },
   },
 
@@ -6309,9 +6309,9 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "va", "fha", "refinance", "heloc", "cash-out", "investment", "reverse-mortgage"],
     adjacentNeighborhoods: ["orchards", "vancouver-wa", "camas"],
     seo: {
-      title: "Buying a Home in Cascade Park, Vancouver WA | The Lindley Team",
+      title: "Buying a Home in Cascade Park, Vancouver WA",
       description:
-        "Real talk on Cascade Park real estate: home prices, schools, I-205 commute to Portland, and what East Vancouver buyers need to know. Bri Lindley, NMLS #1367416, licensed in WA.",
+        "Real talk on Cascade Park real estate: how home prices compare, schools, I-205 commute to Portland, and what East Vancouver buyers need to know. Bri Lindley, NMLS #1367416, licensed in WA.",
     },
   },
 
@@ -6377,7 +6377,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "jumbo", "refinance", "heloc", "cash-out"],
     adjacentNeighborhoods: ["tigard", "king-city", "sherwood", "tualatin", "beaverton"],
     seo: {
-      title: "Buying a Home on Bull Mountain, Tigard OR | The Lindley Team",
+      title: "Buying a Home on Bull Mountain, Tigard OR",
       description:
         "Bull Mountain real estate: unincorporated Washington County, top-rated Tigard-Tualatin schools, and hilltop views. Home prices, commute, and mortgage info from Bri Lindley, NMLS #1367416.",
     },
@@ -6440,7 +6440,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "fha", "va", "refinance", "investment"],
     adjacentNeighborhoods: ["tigard", "bull-mountain", "tualatin", "sherwood"],
     seo: {
-      title: "Buying a Home in King City, OR | The Lindley Team",
+      title: "Buying a Home in King City, OR",
       description:
         "King City real estate: Washington County's most affordable incorporated city, Tigard-Tualatin schools, and single-story homes. Mortgage info from Bri Lindley, NMLS #1367416.",
     },
@@ -6504,7 +6504,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "refinance", "fha", "heloc", "cash-out"],
     adjacentNeighborhoods: ["garden-home", "raleigh-hills", "beaverton", "tigard", "hillsdale"],
     seo: {
-      title: "Buying a Home in Metzger, OR (Portland Address) | The Lindley Team",
+      title: "Buying a Home in Metzger, OR (Portland Address)",
       description:
         "Metzger real estate: Portland mailing address, Washington County taxes, Beaverton schools. What buyers need to know. Bri Lindley, NMLS #1367416.",
     },
@@ -6568,7 +6568,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "refinance", "fha", "cash-out", "heloc"],
     adjacentNeighborhoods: ["metzger", "multnomah-village", "hillsdale", "raleigh-hills", "south-burlingame", "beaverton"],
     seo: {
-      title: "Buying a Home in Garden Home, Portland OR | The Lindley Team",
+      title: "Buying a Home in Garden Home, Portland OR",
       description:
         "Garden Home real estate: Portland address with Washington County parcels, mid-century homes near Gabriel Park. Understand the jurisdiction before you buy. Bri Lindley, NMLS #1367416.",
     },
@@ -6631,7 +6631,7 @@ export const neighborhoods: NeighborhoodData[] = [
     relatedServices: ["purchase", "refinance", "jumbo", "heloc", "cash-out"],
     adjacentNeighborhoods: ["multnomah-village", "garden-home", "hillsdale", "lake-oswego", "west-linn"],
     seo: {
-      title: "Buying a Home in South Burlingame, Portland OR | The Lindley Team",
+      title: "Buying a Home in South Burlingame, Portland OR",
       description:
         "South Burlingame real estate: SW Portland's Tryon Creek neighborhood, 1950s ranches, and Portland Public Schools. Home prices and mortgage info from Bri Lindley, NMLS #1367416.",
     },
@@ -6641,4 +6641,24 @@ export const neighborhoods: NeighborhoodData[] = [
 
 export function getNeighborhoodBySlug(slug: string): NeighborhoodData | undefined {
   return neighborhoods.find((n) => n.slug === slug);
+}
+
+// One place builds each neighborhood's search title and headline, so all 91 pages say
+// "Buying a home in <place>, <city>, <state>" the same way (SEO review, 2026-12-16).
+const CONDO_SLUGS = new Set(["pearl-district", "slabtown"]);
+const ON_SLUGS = new Set(["skyline", "bull-mountain"]);
+
+export function buyingLabel(n: NeighborhoodData) {
+  const kind = CONDO_SLUGS.has(n.slug) ? "condo" : "home";
+  const prep = ON_SLUGS.has(n.slug) ? "on" : "in";
+  const article = n.slug === "pearl-district" ? " the" : "";
+  const where = n.name === n.city ? n.state : `${n.city}, ${n.state}`;
+  // The headline spells the state out: a lone "OR" under "Tigard" read like the word "or".
+  const state = ({ OR: "Oregon", WA: "Washington" } as Record<string, string>)[n.state] ?? n.state;
+  return {
+    lead: `Buying a ${kind} ${prep}${article}`,
+    where,
+    whereLong: n.name === n.city ? state : `${n.city}, ${state}`,
+    title: `Buying a ${kind[0].toUpperCase()}${kind.slice(1)} ${prep}${article} ${n.name}, ${where}`,
+  };
 }

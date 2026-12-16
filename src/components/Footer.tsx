@@ -22,7 +22,8 @@ const loanLinks = [
 const exploreLinks = [
   { name: "Neighborhoods", href: "/neighborhoods" },
   { name: "Journal", href: "/blog" },
-  { name: "Portland guide", href: "/neighborhoods" },
+  { name: "Portland market report", href: "/market-read" },
+  { name: "Rate vs. payment", href: "/compare/payment-vs-rate" },
 ];
 
 const teamLinks = [
@@ -67,13 +68,13 @@ export default function Footer() {
 
         <div className="mt-11 pt-5 border-t border-white/10 flex flex-wrap items-end justify-between gap-4">
           <p className="text-[0.7rem] text-white/40 leading-[1.7] max-w-[82ch]">
-            The Lindley Team at Movement Mortgage, LLC. Movement Mortgage, LLC is an Equal Housing Lender.
+            The ChandlerLindley Team at Movement Mortgage, LLC. Movement Mortgage, LLC is an Equal Housing Lender.
             NMLS ID #39179 (<a href="https://www.nmlsconsumeraccess.org" target="_blank" rel="noopener noreferrer" className="underline hover:text-white/70">www.nmlsconsumeraccess.org</a>).
             David Chandler NMLS #265974 · Brianna Lindley NMLS #1367416. Interest rates and products are subject to
             change without notice and may not be available at the time of loan commitment or rate lock. This is not a
             commitment to lend; terms and conditions apply; not all applicants will qualify. Licensed in OR, WA &amp; AZ.
             Movement Mortgage, LLC, 10135 SE Sunnyside Rd, Suite 125, Clackamas, OR 97015.
-            © {new Date().getFullYear()} The Lindley Team. <a href="/privacy" className="underline hover:text-white/70">Privacy Policy</a>
+            © {new Date().getFullYear()} The ChandlerLindley Team. <a href="/privacy" className="underline hover:text-white/70">Privacy Policy</a>
           </p>
           <span className="font-serif italic text-[1.4rem] text-paper">David &amp; Bri</span>
         </div>

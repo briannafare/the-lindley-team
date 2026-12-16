@@ -109,7 +109,7 @@ export default function Nav() {
         }`}
       >
         <div className="max-w-[1440px] mx-auto px-4 sm:px-5 lg:px-[54px] flex items-center justify-between gap-2.5 sm:gap-6">
-          {/* Brand lockup — the David & Bri / The Lindley Team logo, with
+          {/* Brand lockup — the David & Bri / The ChandlerLindley Team logo, with
               "@ Movement Mortgage" underneath. sr-only keeps the full name
               in the DOM for SEO/screen readers. */}
           <Link
@@ -117,7 +117,7 @@ export default function Nav() {
             onClick={() => setOpen(false)}
             className="z-50 shrink-0 flex flex-col gap-1 sm:gap-1.5 group/brand lg:mr-8 xl:mr-12"
           >
-            <span className="sr-only">The Lindley Team at Movement Mortgage — David &amp; Bri</span>
+            <span className="sr-only">The ChandlerLindley Team at Movement Mortgage — David &amp; Bri</span>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/brand/logo-lockup.webp"

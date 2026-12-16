@@ -16,13 +16,11 @@ export default function Hero() {
         <div className="grid lg:grid-cols-12 lg:gap-x-10 lg:items-start">
           {/* HEADLINE + kicker — the star */}
           <div className="lg:col-start-1 lg:col-end-9 lg:row-start-1">
-            <div className="mb-3 flex items-center gap-3 lg:mb-6">
-              <span className="h-px w-9 bg-ink/40" aria-hidden />
-              <span className="font-body text-[11px] font-semibold uppercase tracking-[0.24em] text-ink-light">
-                Portland mortgage lenders
-              </span>
-            </div>
             <h1 className="font-serif font-semibold text-ink text-[clamp(32px,5.4vw,74px)] leading-[0.96] lg:leading-[0.94] tracking-[-0.03em] pb-[0.06em]">
+              <span className="mb-3 flex items-center gap-3 lg:mb-6 font-body not-italic text-[11px] font-semibold uppercase tracking-[0.24em] text-ink-light leading-normal">
+                <span className="h-px w-9 shrink-0 bg-ink/40" aria-hidden />
+                Portland mortgage lender at Movement Mortgage
+              </span>
               <span className="hero-line block">
                 Nobody{" "}
                 <em className="not-italic relative inline-block">

@@ -11,6 +11,8 @@ import { imageUrl } from "@/sanity/lib/image";
 import { sanityFetch } from "@/sanity/lib/fetch";
 import { postQuery, postSlugsQuery } from "@/sanity/lib/queries";
 import type { Post, PostCard, Faq } from "@/sanity/lib/types";
+import RelatedLinks from "@/components/RelatedLinks";
+import { BLOG_CATEGORY_RELATED } from "@/lib/related-links";
 
 /* ── Static params ────────────────────────────────────────────────────────── */
 
@@ -40,7 +42,8 @@ export async function generateMetadata({
   const post = await getPost(slug);
   if (!post) return {};
 
-  const title = post.seo?.metaTitle || post.title;
+  // Older Sanity titles carry their own brand suffix; the layout template adds it once.
+  const title = (post.seo?.metaTitle || post.title).replace(/\s*[|·—]\s*(The )?(Chandler ?)?Lindley Team.*$/i, "");
   const description = post.seo?.metaDescription || post.excerpt;
   const canonical = post.seo?.canonicalUrl || `/blog/${post.slug}`;
   const og = post.seo?.ogImage?.asset
@@ -124,7 +127,7 @@ function ArticleSchema({ post }: { post: Post }) {
     },
     publisher: {
       "@type": "Organization",
-      name: "The Lindley Team",
+      name: "The ChandlerLindley Team",
       "@id": "https://thelindleyteam.com/#lindleyteam",
     },
     ...(post.categoryLabel ? { articleSection: post.categoryLabel } : {}),
@@ -248,6 +251,9 @@ export default async function BlogPostPage({
               {post.author?.title ?? "Mortgage Loan Officer"}
               {post.author?.credentials ? `, ${post.author.credentials}` : ""}
               &nbsp;&nbsp;·&nbsp;&nbsp;{formatDate(post.date)}
+              {post.updatedAt && post.updatedAt.slice(0, 10) > post.date.slice(0, 10) && (
+                <>&nbsp;&nbsp;·&nbsp;&nbsp;Updated {formatDate(post.updatedAt)}</>
+              )}
             </p>
 
             {/* Excerpt as subtitle */}
@@ -332,6 +338,8 @@ export default async function BlogPostPage({
             </div>
           </section>
         )}
+
+        <RelatedLinks title="Related loans and tools" links={BLOG_CATEGORY_RELATED[post.category]} />
 
         {/* ── CTA ───────────────────────────────────────────────────────────── */}
         <section className="py-20 bg-yellow text-center">

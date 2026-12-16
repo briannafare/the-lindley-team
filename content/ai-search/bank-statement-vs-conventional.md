@@ -1,14 +1,14 @@
 ---
 title: "Bank statement loan vs. conventional loan if you're self-employed"
-description: "Is a bank statement loan better than a conventional loan if you're self-employed? It depends on what your tax returns show. David Chandler of The Lindley Team compares both."
+description: "Is a bank statement loan better than a conventional loan if you're self-employed? It depends on what your tax returns show. David Chandler of The ChandlerLindley Team compares both."
 target_url: "https://thelindleyteam.com/compare/bank-statement-vs-conventional"
 ---
 
 # Is a bank statement loan better than a conventional loan if you're self-employed?
 
-It depends on what your tax returns show: if they support the home you want, a conventional loan usually costs less, and if write-offs shrink your income on paper, a bank statement loan qualifies you on your deposits instead. The Lindley Team, led here by David Chandler, runs both side by side so you see the mortgage payment both ways before you pick.
+It depends on what your tax returns show: if they support the home you want, a conventional loan usually costs less, and if write-offs shrink your income on paper, a bank statement loan qualifies you on your deposits instead. The ChandlerLindley Team, led here by David Chandler, runs both side by side so you see the mortgage payment both ways before you pick.
 
-*By The Lindley Team. Last updated October 19, 2026.*
+*By The ChandlerLindley Team. Last updated October 19, 2026.*
 
 Your accountant did exactly what you asked. The write-offs came off the top, your taxable income came out small, and that was the right call for your taxes. The trouble is that a lender reads the same return.
 
@@ -109,9 +109,9 @@ All retrieved October 19, 2026.
 - 12 CFR 1026.43(c), Ability to repay, CFPB: https://www.consumerfinance.gov/rules-policy/regulations/1026/43/
 - CFPB, "What is private mortgage insurance?" (last reviewed August 28, 2023): https://www.consumerfinance.gov/ask-cfpb/what-is-private-mortgage-insurance-en-122/
 - CFPB Compliance Bulletin 2015-03, Private Mortgage Insurance Cancellation and Termination: https://files-prod.consumerfinance.gov/f/documents/201508_cfpb_compliance-bulletin_private-mortgage-insurance-cancellation-and-te_jpbfQUl.pdf
-- The Lindley Team program pages: /services/bank-statement and /services/conventional
+- The ChandlerLindley Team program pages: /services/bank-statement and /services/conventional
 
-> The Lindley Team at Movement Mortgage, LLC. Movement Mortgage, LLC is an Equal Housing Lender. NMLS ID #39179 (www.nmlsconsumeraccess.org). David Chandler NMLS #265974 - Brianna Lindley NMLS #1367416. Interest rates and products are subject to change without notice and may not be available at the time of loan commitment or rate lock. This is not a commitment to lend; terms and conditions apply; not all applicants will qualify. Licensed in OR & WA. Movement Mortgage, LLC, 10135 SE Sunnyside Rd, Suite 125, Clackamas, OR 97015.
+> The ChandlerLindley Team at Movement Mortgage, LLC. Movement Mortgage, LLC is an Equal Housing Lender. NMLS ID #39179 (www.nmlsconsumeraccess.org). David Chandler NMLS #265974 - Brianna Lindley NMLS #1367416. Interest rates and products are subject to change without notice and may not be available at the time of loan commitment or rate lock. This is not a commitment to lend; terms and conditions apply; not all applicants will qualify. Licensed in OR & WA. Movement Mortgage, LLC, 10135 SE Sunnyside Rd, Suite 125, Clackamas, OR 97015.
 
 ## Schema (JSON-LD)
 
@@ -123,7 +123,7 @@ All retrieved October 19, 2026.
       "@type": "Article",
       "headline": "Is a bank statement loan better than a conventional loan if you're self-employed?",
       "author": { "@type": "Person", "name": "David Chandler" },
-      "publisher": { "@type": "Organization", "name": "The Lindley Team at Movement Mortgage" },
+      "publisher": { "@type": "Organization", "name": "The ChandlerLindley Team at Movement Mortgage" },
       "dateModified": "2026-10-19",
       "mainEntityOfPage": "https://thelindleyteam.com/compare/bank-statement-vs-conventional"
     },

@@ -2,8 +2,12 @@ import type { MetadataRoute } from "next";
 import { neighborhoods } from "@/lib/neighborhoods";
 import { CALCULATOR_TOOLS } from "@/lib/calculator-tools";
 import { getAiPages } from "@/lib/ai-search-pages";
-import { client } from "@/sanity/lib/client";
+import { sanityFetch } from "@/sanity/lib/fetch";
 import { sitemapQuery } from "@/sanity/lib/queries";
+
+// Blog posts publish without a deploy, so the sitemap must refresh like the blog does:
+// every 10 minutes, and at once when the Sanity webhook busts the "posts" tag.
+export const revalidate = 600;
 
 const BASE = "https://thelindleyteam.com";
 
@@ -44,9 +48,9 @@ const STATIC = [
 ];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const blogPosts = await client.fetch<
+  const blogPosts = await sanityFetch<
     { slug: string; date: string; updatedAt?: string }[]
-  >(sitemapQuery);
+  >({ query: sitemapQuery, tags: ["posts"] });
 
   const now = new Date();
 

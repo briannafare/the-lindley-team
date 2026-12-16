@@ -8,6 +8,7 @@ import {
   TaxDeductionInputs,
   FilingStatus,
 } from "@/lib/calculators";
+import { TAX_YEAR } from "@/lib/calculators/tax-deduction";
 import { formatCurrency, formatCurrencyPrecise } from "@/lib/format";
 
 /* ── Input components ── */
@@ -208,7 +209,7 @@ export default function TaxDeductionCalculator() {
                   label="Annual Property Tax"
                   value={annualPropertyTax}
                   onChange={setAnnualPropertyTax}
-                  helper={`SALT deduction capped at ${filingStatus === "married_filing_separately" ? "$5,000" : "$10,000"} per year.`}
+                  helper={`State and local tax deduction capped at ${filingStatus === "married_filing_separately" ? "$20,200" : "$40,400"} per year for ${TAX_YEAR} (lower above $505,000 of income).`}
                 />
               </div>
             </Section>
@@ -265,7 +266,7 @@ export default function TaxDeductionCalculator() {
               <div className="result-card text-center">
                 <p className="text-xs text-ink-500 uppercase tracking-wider mb-1">Marginal Tax Rate</p>
                 <p className="text-2xl font-bold font-display tabular-nums text-ink-900 whitespace-nowrap">{r.marginalTaxRatePct}%</p>
-                <p className="text-xs text-ink-400 mt-0.5">2024 federal bracket</p>
+                <p className="text-xs text-ink-400 mt-0.5">{TAX_YEAR} federal bracket</p>
               </div>
               <div className="result-card text-center">
                 <p className="text-xs text-ink-500 uppercase tracking-wider mb-1">Deductible Interest</p>
@@ -316,7 +317,7 @@ export default function TaxDeductionCalculator() {
                   value={formatCurrencyPrecise(r.totalDeductibleFromMortgage)}
                 />
                 <DetailRow
-                  label="Standard deduction (2024)"
+                  label={`Standard deduction (${TAX_YEAR})`}
                   sub={`For ${FILING_OPTIONS.find(o => o.value === filingStatus)?.sub ?? filingStatus}`}
                   value={formatCurrencyPrecise(r.standardDeduction)}
                   dimmed
@@ -371,10 +372,10 @@ export default function TaxDeductionCalculator() {
               <h3 className="section-title">Assumptions &amp; Limitations</h3>
               <ul className="space-y-2">
                 {[
-                  "Uses 2024 federal income tax brackets and standard deduction amounts.",
+                  `Uses ${TAX_YEAR} federal income tax brackets and standard deduction amounts (IRS Rev. Proc. 2025-32).`,
                   "Mortgage interest is estimated as balance × rate (first-year, maximum estimate). Actual interest decreases each year as you pay down principal.",
                   "Assumes you have no other itemized deductions (charity, medical, etc.). If you do, your actual savings may be higher.",
-                  "SALT deduction is capped at $10,000/year ($5,000 for Married Filing Separately) per current law.",
+                  "The state and local tax deduction is capped at $40,400 a year for 2026 ($20,200 for married filing separately), reduced for incomes over $505,000 but never below $10,000.",
                   "Mortgage interest is fully deductible on balances up to $750,000 ($375,000 for MFS).",
                   "State income taxes are not modeled. Some states offer additional deductions.",
                   "Does not account for the Alternative Minimum Tax (AMT), which can reduce or eliminate this benefit.",

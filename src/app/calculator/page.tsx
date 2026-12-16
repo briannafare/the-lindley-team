@@ -5,7 +5,7 @@ import MortgageCalculator from "@/components/calculators/MortgageCalculator";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Portland Mortgage Calculator — Estimate Your Monthly Payment | The Lindley Team",
+  title: "Portland Mortgage Calculator — Estimate Your Monthly Payment",
   description:
     "Portland mortgage calculator. Estimate your monthly payment including principal, interest, taxes, insurance, and PMI. Updated for current Oregon rates.",
   keywords: [

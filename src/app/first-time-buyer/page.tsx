@@ -3,9 +3,11 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import ContactForm from "@/components/ContactForm";
 import Btn from "@/components/Btn";
+import RelatedLinks from "@/components/RelatedLinks";
+import { FIRST_TIME_RELATED } from "@/lib/related-links";
 
 export const metadata: Metadata = {
-  title: "First-Time Home Buyer in Portland | The Lindley Team at Movement Mortgage",
+  title: "First-Time Home Buyer in Portland",
   description:
     "Buying your first home in Portland? David & Bri at Movement Mortgage walk you through down payment, credit, and Oregon assistance programs — no jargon, no pressure. Licensed OR, WA & AZ. NMLS #1367416 / #265974.",
   alternates: { canonical: "/first-time-buyer" },
@@ -54,10 +56,22 @@ const FAQ = [
   },
 ];
 
+// FAQPage structured data from the same questions shown on the page.
+const FAQ_LD = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: FAQ.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
+
 export default function FirstTimeBuyerPage() {
   return (
     <>
       <Nav />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_LD) }} />
       <main className="bg-paper">
         {/* Hero */}
         <section className="pt-[clamp(24px,5vh,56px)] pb-[clamp(32px,5vw,64px)]">
@@ -66,6 +80,7 @@ export default function FirstTimeBuyerPage() {
               First-time buyers · Portland, OR
             </p>
             <h1 className="font-serif font-semibold text-[clamp(46px,9vw,132px)] leading-[0.92] tracking-[-0.03em]">
+              <span className="block font-sans not-italic text-[0.72rem] font-bold tracking-[0.2em] uppercase text-ink-light leading-normal mb-4">First-time home buyer loans in Portland</span>
               You&rsquo;re closer than <br />
               <em className="italic font-medium text-orange">the internet says.</em>
             </h1>
@@ -169,6 +184,8 @@ export default function FirstTimeBuyerPage() {
         </section>
 
         {/* Closing CTA */}
+        <RelatedLinks title="Where to go next" links={FIRST_TIME_RELATED} />
+
         <section className="max-w-[1400px] mx-auto px-6 lg:px-10 mt-4 mb-[clamp(40px,7vw,100px)]">
           <div className="bg-ink text-paper rounded-[3px] px-[clamp(28px,5vw,80px)] py-[clamp(36px,5vw,80px)] grid md:grid-cols-[1.3fr_1fr] gap-8 md:items-end">
             <h2 className="font-serif font-semibold text-[clamp(32px,5vw,72px)] leading-[0.94] tracking-[-0.03em]">
@@ -179,7 +196,7 @@ export default function FirstTimeBuyerPage() {
                 Start with a free call
               </Btn>
               <span className="block mt-4 font-body text-[13px] tracking-[0.06em] uppercase text-paper/60">
-                The Lindley Team · David &amp; Bri · OR, WA &amp; AZ
+                The ChandlerLindley Team · David &amp; Bri · OR, WA &amp; AZ
               </span>
             </div>
           </div>

@@ -6,9 +6,9 @@ target_url: "https://thelindleyteam.com/services/divorce-lending"
 
 # Can I get or keep a mortgage during a divorce?
 
-Possibly, if the spouse keeping the house can qualify for the loan on their own income, though credit and the settlement terms matter too. The Lindley Team's Bri Lindley, a Certified Divorce Lending Professional (CDLP), starts with a conversation before the settlement is signed.
+Possibly, if the spouse keeping the house can qualify for the loan on their own income, though credit and the settlement terms matter too. The ChandlerLindley Team's Bri Lindley, a Certified Divorce Lending Professional (CDLP), starts with a conversation before the settlement is signed.
 
-*By The Lindley Team. Last updated October 19, 2026.*
+*By The ChandlerLindley Team. Last updated October 19, 2026.*
 
 We can't tell you from this page whether you'll keep the house. Nobody can until the numbers have been run on one income, against the settlement you're being asked to sign. What we can do is run them early, while the settlement is still a draft and can still change.
 
@@ -36,7 +36,7 @@ Fannie Mae sets the rules many conventional loans follow. Here's what it require
 | Everyone involved signs a written agreement stating the terms of the transfer and where the refinance money goes | Both spouses | Fannie Mae Selling Guide B2-1.3-02 |
 | The spouse keeping the house qualifies for the new loan on their own | The keeping spouse | Fannie Mae Selling Guide B2-1.3-02 |
 | The spouse keeping the house can't receive any of the refinance proceeds | The keeping spouse | Fannie Mae Selling Guide B2-1.3-02 |
-| An appraisal sets the value the buyout is figured from | The property | The Lindley Team |
+| An appraisal sets the value the buyout is figured from | The property | The ChandlerLindley Team |
 
 Here's how the equity math works. This is an illustration, not a quote. A home worth $600,000 with a $300,000 mortgage has $300,000 in equity, so each spouse's share is $150,000. The spouse keeping the house would refinance for $450,000: the $300,000 mortgage plus the $150,000 buyout. Your real numbers start with the appraisal.
 
@@ -120,7 +120,7 @@ All retrieved October 19, 2026.
 
 CDLP® is a registered certification mark of the Divorce Lending Association. This page is not legal advice; your attorney decides the terms of your settlement.
 
-> The Lindley Team at Movement Mortgage, LLC. Movement Mortgage, LLC is an Equal Housing Lender. NMLS ID #39179 (www.nmlsconsumeraccess.org). David Chandler NMLS #265974 - Brianna Lindley NMLS #1367416. Interest rates and products are subject to change without notice and may not be available at the time of loan commitment or rate lock. This is not a commitment to lend; terms and conditions apply; not all applicants will qualify. Licensed in OR & WA. Movement Mortgage, LLC, 10135 SE Sunnyside Rd, Suite 125, Clackamas, OR 97015.
+> The ChandlerLindley Team at Movement Mortgage, LLC. Movement Mortgage, LLC is an Equal Housing Lender. NMLS ID #39179 (www.nmlsconsumeraccess.org). David Chandler NMLS #265974 - Brianna Lindley NMLS #1367416. Interest rates and products are subject to change without notice and may not be available at the time of loan commitment or rate lock. This is not a commitment to lend; terms and conditions apply; not all applicants will qualify. Licensed in OR & WA. Movement Mortgage, LLC, 10135 SE Sunnyside Rd, Suite 125, Clackamas, OR 97015.
 
 ## Schema (JSON-LD)
 
@@ -132,7 +132,7 @@ CDLP® is a registered certification mark of the Divorce Lending Association. Th
       "@type": "Article",
       "headline": "Can I get or keep a mortgage during a divorce?",
       "author": { "@type": "Person", "name": "Bri Lindley", "jobTitle": "Certified Divorce Lending Professional (CDLP)" },
-      "publisher": { "@type": "Organization", "name": "The Lindley Team at Movement Mortgage" },
+      "publisher": { "@type": "Organization", "name": "The ChandlerLindley Team at Movement Mortgage" },
       "dateModified": "2026-10-19",
       "mainEntityOfPage": "https://thelindleyteam.com/services/divorce-lending"
     },

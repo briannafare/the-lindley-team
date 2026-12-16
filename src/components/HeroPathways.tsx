@@ -110,7 +110,7 @@ const BRI_CDLP = {
 const SERVICES_LD = {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  name: "Mortgage services — The Lindley Team, Portland Oregon",
+  name: "Mortgage services — The ChandlerLindley Team, Portland Oregon",
   itemListElement: PATHWAYS.map((p, i) => ({
     "@type": "ListItem",
     position: i + 1,
@@ -226,7 +226,7 @@ export default function HeroPathways() {
       {/* Entity-dense lead-in: humans skim it, AI engines get brand + services
           + geography as a single extractable claim. */}
       <p className="text-[15px] text-ink-mid leading-relaxed mt-4 max-w-[70ch]">
-        The Lindley Team offers home purchase loans, refinancing, divorce lending, and
+        The ChandlerLindley Team offers home purchase loans, refinancing, divorce lending, and
         investment property financing for homeowners and investors across the Portland metro.
       </p>
 

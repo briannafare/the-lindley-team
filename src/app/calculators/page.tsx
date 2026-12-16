@@ -6,7 +6,7 @@ import Btn from "@/components/Btn";
 import { CALCULATOR_TOOLS } from "@/lib/calculator-tools";
 
 export const metadata: Metadata = {
-  title: "Mortgage Calculators — Portland, Oregon | The Lindley Team",
+  title: "Mortgage Calculators — Portland, Oregon",
   description:
     "Free mortgage calculators for Portland buyers and owners: affordability, rent vs buy, cash to close, house hacking, debt consolidation, payoff strategy, tax deduction, CLTV, and more.",
   alternates: { canonical: "/calculators" },
@@ -27,7 +27,7 @@ const ON_SERVICE_PAGES = [
 const LD = {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  name: "Mortgage calculators — The Lindley Team, Portland Oregon",
+  name: "Mortgage calculators — The ChandlerLindley Team, Portland Oregon",
   itemListElement: CALCULATOR_TOOLS.map((t, i) => ({
     "@type": "ListItem",
     position: i + 1,
@@ -64,7 +64,7 @@ export default function CalculatorsPage() {
               <em className="italic font-medium text-orange">calculators</em>
             </h1>
             <p className="text-lg text-ink-mid font-normal leading-relaxed max-w-[680px]">
-              The Lindley Team offers free mortgage calculators for buyers and homeowners
+              The ChandlerLindley Team offers free mortgage calculators for buyers and homeowners
               across the Portland metro — affordability, rent versus buy, cash to close,
               house hacking, debt consolidation, payoff strategy, and more. No sign-up,
               no credit pull.

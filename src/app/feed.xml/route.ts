@@ -38,7 +38,7 @@ export async function GET() {
   <channel>
     <title>The Lindley Journal</title>
     <link>${SITE}/blog</link>
-    <description>Portland mortgage insights from The Lindley Team at Movement Mortgage.</description>
+    <description>Portland mortgage insights from The ChandlerLindley Team at Movement Mortgage.</description>
     <language>en-us</language>
     <atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml" />
 ${items}

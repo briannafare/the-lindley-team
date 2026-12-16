@@ -1,3 +1,5 @@
+import { LOAN_LIMITS as L } from "@/lib/loan-limits";
+
 export interface ServiceData {
   slug: string;
   name: string;
@@ -37,12 +39,12 @@ export const services: ServiceData[] = [
     name: "Purchase Loans",
     shortName: "Purchase",
     tagline: "Most home loans are simpler than they feel. We'll walk you through yours and get it closed.",
-    description: "A purchase loan is the mortgage you use to buy a home. The Lindley Team at Movement Mortgage helps you find the right loan structure for your income, credit profile, down payment, and long-term financial goals. Whether you're a first-time buyer in Portland's Sellwood neighborhood or upgrading to a larger home in Lake Oswego, the purchase process starts with understanding where you are financially and where you want to go.",
+    description: "A purchase loan is the mortgage you use to buy a home. The ChandlerLindley Team at Movement Mortgage helps you find the right loan structure for your income, credit profile, down payment, and long-term financial goals. Whether you're a first-time buyer in Portland's Sellwood neighborhood or upgrading to a larger home in Lake Oswego, the purchase process starts with understanding where you are financially and where you want to go.",
     icon: "circle",
     tag: "Most Popular",
     seo: {
-      title: "Portland Purchase Mortgage Loans | The Lindley Team",
-      description: "Get pre-approved for a Portland home purchase with The Lindley Team at Movement Mortgage. Licensed in OR, WA & AZ. NMLS #1367416 / #265974.",
+      title: "Portland Purchase Mortgage Loans",
+      description: "Get pre-approved for a Portland home purchase with The ChandlerLindley Team at Movement Mortgage. Licensed in OR, WA & AZ. NMLS #1367416 / #265974.",
       keywords: ["Portland mortgage", "Oregon home loan", "Portland home purchase", "first time home buyer Portland", "mortgage lender Portland OR"],
       aeoQuestion: "How do I get a mortgage to buy a home in Portland Oregon?",
     },
@@ -99,7 +101,7 @@ export const services: ServiceData[] = [
     description: "Refinancing replaces your current mortgage with a new one, ideally on better terms. The most common reasons: locking in a lower interest rate, switching from an adjustable-rate to a fixed-rate mortgage, shortening your loan term (e.g., 30-year to 15-year), or removing PMI once you've built 20% equity. But refinancing isn't always the right move — it comes with closing costs that need to be weighed against your savings. That's where we come in. We'll run the numbers honestly and tell you whether refinancing makes financial sense for your specific situation, even if the answer is 'not right now.'",
     icon: "square",
     seo: {
-      title: "Portland Mortgage Refinance | The Lindley Team",
+      title: "Portland Mortgage Refinance",
       description: "Should you refinance your Portland mortgage? We'll run the numbers and tell you honestly — no refi that doesn't pay for itself. Movement Mortgage programs, licensed OR, WA & AZ. NMLS #1367416 / #265974.",
       keywords: ["Portland refinance", "Oregon mortgage refinance", "refinance rates Portland", "should I refinance my mortgage", "Portland refi"],
       aeoQuestion: "When should I refinance my mortgage in Oregon?",
@@ -158,7 +160,7 @@ export const services: ServiceData[] = [
     icon: "triangle",
     tag: "Specialist",
     seo: {
-      title: "Divorce Mortgage Specialist Portland | CDLP | The Lindley Team",
+      title: "Divorce Mortgage Specialist Portland | CDLP",
       description: "Certified Divorce Lending Professional in Portland OR. Equity buyouts, refinancing during divorce, qualification analysis. Protect your home and your future.",
       keywords: ["divorce mortgage Portland", "CDLP Portland Oregon", "divorce lending specialist", "equity buyout mortgage", "divorce refinance Oregon"],
       aeoQuestion: "How does a divorce affect my mortgage in Oregon?",
@@ -216,7 +218,7 @@ export const services: ServiceData[] = [
     description: "FHA loans are mortgages insured by the Federal Housing Administration, designed to make homeownership accessible to buyers who might not qualify for conventional financing. With down payments as low as 3.5% and credit score requirements starting at 580, FHA loans are one of the most popular programs for first-time home buyers in the Portland metro area.",
     icon: "star",
     seo: {
-      title: "FHA Loans Portland Oregon | Low Down Payment | The Lindley Team",
+      title: "FHA Loans Portland Oregon | Low Down Payment",
       description: "FHA loans in Portland with 3.5% down and flexible credit requirements. Expert guidance for first-time buyers in Oregon and Washington. NMLS #1367416.",
       keywords: ["FHA loan Portland", "FHA mortgage Oregon", "first time buyer FHA Portland", "FHA requirements Oregon", "low down payment mortgage Portland"],
       aeoQuestion: "What are the FHA loan requirements in Oregon?",
@@ -236,7 +238,7 @@ export const services: ServiceData[] = [
       { label: "Property", value: "Must be primary residence; FHA appraisal required" },
     ],
     pros: ["Low 3.5% down payment", "Credit scores as low as 580", "Seller can contribute up to 6% toward closing costs", "Assumable by future buyers"],
-    cons: ["Mortgage Insurance Premium (MIP) for life of loan on most terms", "Property must meet FHA condition standards", "Loan limits apply ($517,500 in Portland metro 2024)", "Primary residence only — no investment properties"],
+    cons: ["Mortgage Insurance Premium (MIP) for life of loan on most terms", "Property must meet FHA condition standards", `Loan limits apply: ${L.fha} for a single-family home in the Portland metro in ${L.year}`, "Primary residence only — no investment properties"],
     process: [
       { step: "01", title: "Discovery Call", desc: "We review your credit, income, and savings to confirm FHA is the right fit vs. other low-down-payment options." },
       { step: "02", title: "Pre-Approval", desc: "Full pre-approval with FHA-specific underwriting. You'll have a letter ready for offers." },
@@ -248,7 +250,7 @@ export const services: ServiceData[] = [
       { q: "How much is the FHA down payment?", a: "The minimum is 3.5% of the purchase price. On a $400,000 Portland home, that's $14,000. This can come from savings, gifts from family, or Oregon down payment assistance programs." },
       { q: "What is FHA mortgage insurance (MIP)?", a: "FHA charges an upfront MIP of 1.75% of the loan amount (rolled into the loan) plus an annual MIP of 0.55% paid monthly. On most FHA loans, MIP lasts the life of the loan unless you refinance to conventional." },
       { q: "Can I use an FHA loan for a condo in Portland?", a: "Yes, but the condo complex must be on the FHA-approved list. Not all Portland condos qualify. We can check eligibility before you make an offer." },
-      { q: "What are FHA loan limits in Portland?", a: "FHA loan limits vary by county and are updated annually. We'll confirm the current limit for your target area during our initial conversation." },
+      { q: "What are FHA loan limits in Portland?", a: `For ${L.year}, the FHA limit for a single-family home in the Portland metro (Multnomah, Washington, Clackamas, Columbia, Yamhill and Clark counties) is ${L.fha}, up from ${L.prior.fha} in ${L.prior.year}. HUD sets the limits by county and updates them each year. Duplexes and larger properties have higher limits, and we'll confirm the number for the exact address in our first conversation.` },
       { q: "Can I buy a fixer-upper with an FHA loan?", a: "The standard FHA 203(b) loan requires the home to meet minimum condition standards. For fixer-uppers, the FHA 203(k) renovation loan lets you finance both the purchase and renovations in one mortgage." },
     ],
   },
@@ -260,7 +262,7 @@ export const services: ServiceData[] = [
     description: "VA loans are mortgage loans guaranteed by the U.S. Department of Veterans Affairs, available to active-duty service members, veterans, and eligible surviving spouses. The terms are strong: zero down payment, no private mortgage insurance, competitive interest rates, and flexible qualification standards. If you've served, this is a benefit you've earned and we'll make sure you use it to its full advantage.",
     icon: "concentric",
     seo: {
-      title: "VA Loans Portland Oregon | Zero Down | The Lindley Team",
+      title: "VA Loans Portland Oregon | Zero Down",
       description: "VA home loans in Portland with zero down payment and no PMI. Expert guidance for veterans and active-duty service members. Licensed in OR/WA.",
       keywords: ["VA loan Portland", "VA mortgage Oregon", "veteran home loan Portland", "zero down mortgage Oregon", "VA loan requirements"],
       aeoQuestion: "How do VA loans work in Oregon?",
@@ -297,7 +299,7 @@ export const services: ServiceData[] = [
     description: "Jumbo loans exceed the conforming loan limits set by the Federal Housing Finance Agency. In the Portland metro area, any mortgage above the conforming limit requires a jumbo loan. These are common for buyers in neighborhoods like Dunthorpe, Lake Oswego, West Hills, and the Pearl District where home prices regularly exceed conforming limits.",
     icon: "squircle",
     seo: {
-      title: "Jumbo Loans Portland Oregon | The Lindley Team",
+      title: "Jumbo Loans Portland Oregon",
       description: "Jumbo mortgage loans for Portland's premium properties. Competitive rates on loans above conforming limits. Expert guidance for high-value purchases.",
       keywords: ["jumbo loan Portland", "jumbo mortgage Oregon", "high value mortgage Portland", "Portland luxury home loan"],
       aeoQuestion: "What is a jumbo loan and do I need one in Portland?",
@@ -320,7 +322,7 @@ export const services: ServiceData[] = [
       { step: "04", title: "Close", desc: "Closing on a jumbo loan follows the same process — just bigger numbers." },
     ],
     faqs: [
-      { q: "What is the jumbo loan limit in Portland?", a: "Any loan above the current conforming limit is considered jumbo. This limit is updated annually by the FHFA. We'll confirm the current limit for your specific county during our initial conversation." },
+      { q: "What is the jumbo loan limit in Portland?", a: `Any loan above the conforming limit is a jumbo loan. For ${L.year}, the conforming limit for a single-family home in the Portland metro is ${L.conforming} (it was ${L.prior.conforming} in ${L.prior.year}), so a loan above that amount is jumbo. The FHFA sets the limit and updates it every year.` },
       { q: "Are jumbo loan rates higher?", a: "Historically yes, but the gap has narrowed significantly. In some cases, jumbo rates are actually competitive with or even below conforming rates. It depends on your credit profile and down payment." },
       { q: "Can I get a jumbo loan with less than 20% down?", a: "Some programs allow 10-15% down on jumbo loans, but you'll likely pay a higher rate. With 20%+ down, you'll generally see stronger pricing and avoid the extra costs that come with a smaller down payment." },
     ],
@@ -333,7 +335,7 @@ export const services: ServiceData[] = [
     description: "A cash-out refinance replaces your existing mortgage with a larger one, and you receive the difference in cash. If your home is worth $600,000 and you owe $350,000, you have $250,000 in equity. A cash-out refi lets you tap into that equity for home improvements, debt consolidation, investments, or any other purpose — at mortgage rates that are typically far lower than credit cards, personal loans, or HELOCs.",
     icon: "hexagon",
     seo: {
-      title: "Cash-Out Refinance Portland | Tap Your Equity | The Lindley Team",
+      title: "Cash-Out Refinance Portland | Tap Your Equity",
       description: "Cash-out refinance in Portland. Turn your home equity into capital for renovations, debt consolidation, or investment. Licensed in OR/WA.",
       keywords: ["cash out refinance Portland", "home equity cash out Oregon", "cash out refi Portland", "tap home equity Oregon"],
       aeoQuestion: "How much equity can I cash out of my home?",
@@ -369,7 +371,7 @@ export const services: ServiceData[] = [
     description: "A Home Equity Line of Credit (HELOC) works like a credit card secured by your home. You're approved for a maximum credit limit based on your equity, and you can draw from it as needed during the draw period (typically 10 years). You only pay interest on what you borrow. HELOCs are ideal for ongoing expenses like home renovations, education costs, or as an emergency fund — situations where you don't need all the money at once.",
     icon: "ellipse",
     seo: {
-      title: "HELOC Portland Oregon | Home Equity Line of Credit | The Lindley Team",
+      title: "HELOC Portland Oregon | Home Equity Line of Credit",
       description: "HELOC in Portland — flexible home equity credit line. Draw what you need, pay interest only on what you use. Licensed in OR/WA.",
       keywords: ["HELOC Portland", "home equity line of credit Oregon", "HELOC rates Portland", "HELOC vs cash out refinance"],
       aeoQuestion: "How does a HELOC work and should I get one?",
@@ -405,7 +407,7 @@ export const services: ServiceData[] = [
     description: "Investment property loans finance properties you won't live in — rentals, flips, or multi-unit buildings. They come with different rules than primary residence loans: higher down payments, higher rates, and stricter qualification. But Portland's rental market makes investment properties a strong wealth-building strategy when financed correctly. We work with investors at every level, from first-time landlords buying a duplex to experienced investors scaling their portfolio.",
     icon: "diamond",
     seo: {
-      title: "Investment Property Loans Portland | The Lindley Team",
+      title: "Investment Property Loans Portland",
       description: "Investment property financing in Portland. DSCR loans, conventional investment mortgages, and portfolio strategies. Build wealth through Oregon real estate.",
       keywords: ["investment property loan Portland", "rental property mortgage Oregon", "DSCR loan Portland", "Portland real estate investor financing"],
       aeoQuestion: "How do I finance an investment property in Portland?",
@@ -441,7 +443,7 @@ export const services: ServiceData[] = [
     description: "A reverse mortgage (formally a Home Equity Conversion Mortgage or HECM) is a real loan, not a giveaway: it lets homeowners aged 62+ borrow against their home equity without making monthly mortgage payments, but interest still accrues, you're still responsible for property taxes and insurance, and the balance comes due when you sell, move out, or pass away. It's not the right fit for everyone. For the right situation — supplementing retirement income, paying off an existing mortgage payment, or funding aging-in-place work — it can be a genuinely useful tool. HUD-approved counseling is required before you apply, and we'll walk you through the honest tradeoffs, not just the upside.",
     icon: "split-circle",
     seo: {
-      title: "Reverse Mortgage Portland Oregon | HECM | The Lindley Team",
+      title: "Reverse Mortgage Portland Oregon | HECM",
       description: "Reverse mortgages (HECM) in Portland for homeowners 62+. Honest guidance on the real tradeoffs — not just the upside. Not a government agency; HUD-approved counseling required.",
       keywords: ["reverse mortgage Portland", "HECM Oregon", "reverse mortgage 62+", "Portland reverse mortgage lender"],
       aeoQuestion: "How does a reverse mortgage work in Oregon?",
@@ -476,11 +478,11 @@ export const services: ServiceData[] = [
     name: "Conventional Loans",
     shortName: "Conventional",
     tagline: "The loan most Portland buyers end up with — and usually the right call. As little as 3% down with solid credit.",
-    description: "A conventional loan is a mortgage that isn't backed by a government agency — it follows Fannie Mae and Freddie Mac guidelines instead. For borrowers with a 620+ credit score, it's often the more straightforward route to a Portland home: down payments start at 3%, mortgage insurance drops off once you reach 20% equity, and the paperwork is lighter than FHA. The Lindley Team walks you through whether conventional beats FHA for your numbers — the answer depends on your credit score and down payment, and we'll show you both side by side.",
+    description: "A conventional loan is a mortgage that isn't backed by a government agency — it follows Fannie Mae and Freddie Mac guidelines instead. For borrowers with a 620+ credit score, it's often the more straightforward route to a Portland home: down payments start at 3%, mortgage insurance drops off once you reach 20% equity, and the paperwork is lighter than FHA. The ChandlerLindley Team walks you through whether conventional beats FHA for your numbers — the answer depends on your credit score and down payment, and we'll show you both side by side.",
     icon: "circle",
     tag: "Most Common",
     seo: {
-      title: "Conventional Home Loans Portland Oregon | 3% Down | The Lindley Team",
+      title: "Conventional Home Loans Portland Oregon | 3% Down",
       description: "Conventional mortgage loans in Portland with as little as 3% down. We'll show you conventional vs. FHA side by side. Licensed OR, WA & AZ. NMLS #1367416 / #265974.",
       keywords: ["conventional loan Portland", "conventional mortgage Oregon", "3 percent down conventional", "conventional vs FHA Oregon", "Fannie Mae loan Portland"],
       aeoQuestion: "What is a conventional loan and how much do I need down in Oregon?",
@@ -524,7 +526,7 @@ export const services: ServiceData[] = [
       { q: "Is 3% down really possible on a conventional loan?", a: "Yes — first-time buyer conventional programs allow 3% down. On a $500,000 Portland home, that's $15,000. You'll pay PMI until you reach 20% equity, but unlike FHA, it eventually goes away without refinancing." },
       { q: "Conventional vs. FHA — which is better?", a: "It depends almost entirely on your credit score and down payment. Strong credit usually favors conventional (cheaper PMI that cancels). Lower scores or thin savings can favor FHA. We run both and show you the actual monthly numbers — it takes about ten minutes." },
       { q: "What is PMI and how do I get rid of it?", a: "Private mortgage insurance protects the lender when you put down less than 20%. It's removable: once you reach 20% equity through payments or appreciation, you can request cancellation, and at 22% it drops automatically. That's a major advantage over FHA's insurance, which usually lasts the life of the loan." },
-      { q: "What's the conforming loan limit in Portland?", a: "Conforming limits adjust annually and vary by county. If your loan amount is above the limit for Multnomah, Washington, or Clackamas County, you're in jumbo territory — which we also handle. We'll tell you which side of the line you're on in the first call." },
+      { q: "What's the conforming loan limit in Portland?", a: `For ${L.year}, the conforming limit for a single-family home in Multnomah, Washington, Clackamas and Clark counties is ${L.conforming}, up from ${L.prior.conforming} in ${L.prior.year}. The FHFA sets it and updates it every year. If your loan amount is above it, you're in jumbo territory, which we also handle. We'll tell you which side of the line you're on in the first call.` },
     ],
   },
   {
@@ -535,7 +537,7 @@ export const services: ServiceData[] = [
     description: "A USDA loan is a zero-down mortgage backed by the U.S. Department of Agriculture for homes in eligible rural and suburban areas. 'Rural' is more generous than it sounds: communities on the edges of the Portland metro — parts of Yamhill, Columbia, and Clark County, and towns like Newberg, Estacada, and Battle Ground — often qualify. If you're open to living outside the city core, USDA can put you in a home with no down payment and competitive rates. We check address eligibility in minutes.",
     icon: "hexagon",
     seo: {
-      title: "USDA Home Loans Oregon | Zero Down | The Lindley Team",
+      title: "USDA Home Loans Oregon | Zero Down",
       description: "USDA loans near Portland: zero down payment for eligible areas like Newberg, Estacada, and Battle Ground. We check eligibility in minutes. NMLS #1367416 / #265974.",
       keywords: ["USDA loan Oregon", "zero down home loan Oregon", "USDA eligible areas Portland", "USDA loan Newberg", "rural development loan Washington state"],
       aeoQuestion: "Can I get a zero-down USDA loan near Portland Oregon?",
@@ -590,7 +592,7 @@ export const services: ServiceData[] = [
     description: "New construction financing covers homes that don't exist yet — whether you're buying from a builder or building on your own lot. The timing is different from a standard purchase: rate locks have to survive a build schedule, draws have to match construction milestones, and the appraisal happens on a house that's still on paper. David has financed new builds for two decades and knows how to structure the loan so a delayed drywall delivery doesn't blow up your rate lock.",
     icon: "square",
     seo: {
-      title: "New Construction Loans Portland Oregon | The Lindley Team",
+      title: "New Construction Loans Portland Oregon",
       description: "Construction and new-build home financing in Portland. Extended rate locks, builder coordination, construction-to-permanent loans. NMLS #265974 / #1367416.",
       keywords: ["construction loan Portland", "new construction financing Oregon", "construction to permanent loan", "new build mortgage Portland", "builder financing Oregon"],
       aeoQuestion: "How do construction loans work in Oregon?",
@@ -646,7 +648,7 @@ export const services: ServiceData[] = [
     icon: "diamond",
     tag: "Self-Employed",
     seo: {
-      title: "Bank Statement Loans Portland | Self-Employed Mortgage Oregon | The Lindley Team",
+      title: "Bank Statement Loans Portland | Self-Employed Mortgage Oregon",
       description: "Self-employed mortgage loans in Portland using bank statements instead of tax returns. 1099, contractor, and business-owner friendly. NMLS #265974 / #1367416.",
       keywords: ["bank statement loan Oregon", "self employed mortgage Portland", "1099 home loan Oregon", "no tax return mortgage", "business owner mortgage Portland"],
       aeoQuestion: "How can I get a mortgage if I'm self-employed and write off most of my income?",
@@ -702,7 +704,7 @@ export const services: ServiceData[] = [
     icon: "concentric",
     tag: "Investors",
     seo: {
-      title: "DSCR Loans Portland Oregon | Investment Property Financing | The Lindley Team",
+      title: "DSCR Loans Portland Oregon | Investment Property Financing",
       description: "DSCR investor loans in Portland — qualify on rental income, not personal income. Built for scaling portfolios. NMLS #265974 / #1367416.",
       keywords: ["DSCR loan Oregon", "DSCR loan Portland", "investment property loan no tax returns", "rental property financing Oregon", "portfolio investor loan Portland"],
       aeoQuestion: "What is a DSCR loan and how do I qualify for one in Oregon?",
@@ -757,7 +759,7 @@ export const services: ServiceData[] = [
     description: "Down payment assistance (DPA) programs offer grants, forgivable loans, and low-interest second loans that cover part or all of your down payment and closing costs. Oregon Housing and Community Services (OHCS), the Washington State Housing Finance Commission, and various city and county programs all run active assistance — and eligibility reaches further into the middle class than most people assume. We keep current on what's funded, what's waitlisted, and what stacks with which loan types, because this landscape changes constantly.",
     icon: "star",
     seo: {
-      title: "Down Payment Assistance Oregon & Washington | OHCS Programs | The Lindley Team",
+      title: "Down Payment Assistance Oregon & Washington | OHCS Programs",
       description: "Oregon and Washington down payment assistance: OHCS programs, grants, and forgivable seconds explained. Find out what you qualify for. NMLS #1367416 / #265974.",
       keywords: ["down payment assistance Oregon", "OHCS down payment assistance", "first time buyer grants Portland", "Washington down payment assistance", "Oregon Bond loan program"],
       aeoQuestion: "What down payment assistance programs are available in Oregon and Washington?",

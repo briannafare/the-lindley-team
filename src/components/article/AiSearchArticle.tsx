@@ -2,6 +2,8 @@ import Link from "next/link";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import { BASE, type AiPage } from "@/lib/ai-search-pages";
+import RelatedLinks from "@/components/RelatedLinks";
+import { COMPARE_RELATED, SERVICE_RELATED } from "@/lib/related-links";
 
 export function JsonLd({ data }: { data: unknown }) {
   return (
@@ -24,11 +26,11 @@ export function schemaFor(p: AiPage, opts: { articleOnly?: boolean } = {}) {
       dateModified: p.updated,
       mainEntityOfPage: { "@type": "WebPage", "@id": url },
       author: p.authors.map((name) =>
-        name.startsWith("The Lindley Team")
-          ? { "@type": "Organization", name: "The Lindley Team at Movement Mortgage", "@id": `${BASE}/#lindleyteam` }
+        name.startsWith("The ChandlerLindley Team")
+          ? { "@type": "Organization", name: "The ChandlerLindley Team at Movement Mortgage", "@id": `${BASE}/#lindleyteam` }
           : { "@type": "Person", name }
       ),
-      publisher: { "@type": "Organization", name: "The Lindley Team at Movement Mortgage", "@id": `${BASE}/#lindleyteam` },
+      publisher: { "@type": "Organization", name: "The ChandlerLindley Team at Movement Mortgage", "@id": `${BASE}/#lindleyteam` },
     },
     {
       "@type": "BreadcrumbList",
@@ -46,7 +48,7 @@ export function schemaFor(p: AiPage, opts: { articleOnly?: boolean } = {}) {
       name: p.h1,
       description: p.description,
       url,
-      provider: { "@type": "Organization", name: "The Lindley Team at Movement Mortgage", "@id": `${BASE}/#lindleyteam` },
+      provider: { "@type": "Organization", name: "The ChandlerLindley Team at Movement Mortgage", "@id": `${BASE}/#lindleyteam` },
       areaServed: [
         { "@type": "State", name: "Oregon" },
         { "@type": "State", name: "Washington" },
@@ -116,6 +118,7 @@ export default function AiSearchArticle({ page }: { page: AiPage }) {
             />
           </div>
         </section>
+        <RelatedLinks links={page.kind === "compare" ? COMPARE_RELATED[page.slug] : SERVICE_RELATED[page.slug]} />
       </main>
       <Footer />
     </>

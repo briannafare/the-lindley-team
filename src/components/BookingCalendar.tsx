@@ -41,7 +41,7 @@ export default function BookingCalendar({
   return (
     <iframe
       src={url}
-      title="Book a time with The Lindley Team"
+      title="Book a time with The ChandlerLindley Team"
       scrolling="no"
       className="booking-calendar w-full rounded-[1.5rem] border border-border bg-paper shadow-[0_24px_70px_rgba(0,0,0,0.06)]"
       style={{ minHeight: 680, border: 0 }}

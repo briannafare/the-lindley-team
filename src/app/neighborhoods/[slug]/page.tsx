@@ -1,4 +1,4 @@
-import { neighborhoods, getNeighborhoodBySlug } from "@/lib/neighborhoods";
+import { neighborhoods, getNeighborhoodBySlug, buyingLabel } from "@/lib/neighborhoods";
 import NeighborhoodPageLayout from "@/components/neighborhoods/NeighborhoodPageLayout";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
@@ -15,14 +15,15 @@ export async function generateMetadata({
   const neighborhood = getNeighborhoodBySlug(params.slug);
   if (!neighborhood) return {};
   const canonical = `/neighborhoods/${neighborhood.slug}`;
+  const title = buyingLabel(neighborhood).title;
   return {
-    title: neighborhood.seo.title,
+    title,
     description: neighborhood.seo.description,
     alternates: { canonical },
     openGraph: {
       type: "article",
       url: canonical,
-      title: neighborhood.seo.title,
+      title,
       description: neighborhood.seo.description,
     },
   };

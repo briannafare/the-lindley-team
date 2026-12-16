@@ -2,11 +2,13 @@
  * Mortgage Interest Tax Deduction Estimator.
  *
  * Estimates the federal income tax benefit of itemizing mortgage interest
- * and property taxes. Uses 2024 tax brackets and standard deduction amounts.
+ * and property taxes. Uses tax-year 2026 brackets and standard deduction amounts
+ * (IRS Rev. Proc. 2025-32). Update TAX_YEAR and the tables below each fall.
  *
  * Key rules modeled:
  * - Mortgage interest deductible on loan balances up to $750k ($375k for MFS)
- * - SALT (state & local tax) deduction capped at $10k ($5k for MFS)
+ * - SALT (state & local tax) deduction capped at $40,400 ($20,200 MFS) for 2026, reduced by 30%
+ *   of income over $505,000 ($252,500 MFS) but never below $10,000 ($5,000 MFS)
  * - Tax savings = deductible amount × marginal rate (only if itemizing)
  * - Savings shown assume total itemized deductions exceed the standard deduction
  *
@@ -19,51 +21,59 @@ export type FilingStatus =
   | "married_filing_separately"
   | "head_of_household";
 
-/** 2024 standard deduction amounts */
+export const TAX_YEAR = 2026;
+
+/** 2026 standard deduction amounts */
 export const STANDARD_DEDUCTION: Record<FilingStatus, number> = {
-  single: 14600,
-  married_filing_jointly: 29200,
-  married_filing_separately: 14600,
-  head_of_household: 21900,
+  single: 16100,
+  married_filing_jointly: 32200,
+  married_filing_separately: 16100,
+  head_of_household: 24150,
 };
 
 /** Mortgage interest deduction balance cap */
-const MORTGAGE_CAP: Record<FilingStatus, number> = {
+export const MORTGAGE_CAP: Record<FilingStatus, number> = {
   single: 750000,
   married_filing_jointly: 750000,
   married_filing_separately: 375000,
   head_of_household: 750000,
 };
 
-/** SALT cap (property tax + state income tax combined) */
-const SALT_CAP: Record<FilingStatus, number> = {
-  single: 10000,
-  married_filing_jointly: 10000,
-  married_filing_separately: 5000,
-  head_of_household: 10000,
+/** SALT cap for 2026 (One Big Beautiful Bill Act): base cap, income where it starts to shrink, and floor */
+const SALT_RULES: Record<FilingStatus, { cap: number; threshold: number; floor: number }> = {
+  single: { cap: 40400, threshold: 505000, floor: 10000 },
+  married_filing_jointly: { cap: 40400, threshold: 505000, floor: 10000 },
+  married_filing_separately: { cap: 20200, threshold: 252500, floor: 5000 },
+  head_of_household: { cap: 40400, threshold: 505000, floor: 10000 },
 };
 
-/** 2024 federal income tax brackets: [upperBound, marginalRate] */
+/** The cap drops by 30% of income above the threshold, never below the floor. */
+export function saltCapFor(status: FilingStatus, income: number): number {
+  const r = SALT_RULES[status];
+  return Math.max(r.floor, r.cap - 0.3 * Math.max(0, income - r.threshold));
+}
+
+/** 2026 federal income tax brackets: [upperBound, marginalRate] (Rev. Proc. 2025-32) */
 const BRACKETS: Record<FilingStatus, [number, number][]> = {
   single: [
-    [11600, 0.10], [47150, 0.12], [100525, 0.22],
-    [191950, 0.24], [243725, 0.32], [609350, 0.35], [Infinity, 0.37],
+    [12400, 0.10], [50400, 0.12], [105700, 0.22],
+    [201775, 0.24], [256225, 0.32], [640600, 0.35], [Infinity, 0.37],
   ],
   married_filing_jointly: [
-    [23200, 0.10], [94300, 0.12], [201050, 0.22],
-    [383900, 0.24], [487450, 0.32], [731200, 0.35], [Infinity, 0.37],
+    [24800, 0.10], [100800, 0.12], [211400, 0.22],
+    [403550, 0.24], [512450, 0.32], [768700, 0.35], [Infinity, 0.37],
   ],
   married_filing_separately: [
-    [11600, 0.10], [47150, 0.12], [100525, 0.22],
-    [191950, 0.24], [243725, 0.32], [365600, 0.35], [Infinity, 0.37],
+    [12400, 0.10], [50400, 0.12], [105700, 0.22],
+    [201775, 0.24], [256225, 0.32], [384350, 0.35], [Infinity, 0.37],
   ],
   head_of_household: [
-    [16550, 0.10], [63100, 0.12], [100500, 0.22],
-    [191950, 0.24], [243700, 0.32], [609350, 0.35], [Infinity, 0.37],
+    [17700, 0.10], [67450, 0.12], [105700, 0.22],
+    [201750, 0.24], [256200, 0.32], [640600, 0.35], [Infinity, 0.37],
   ],
 };
 
-function getMarginalRate(income: number, status: FilingStatus): number {
+export function getMarginalRate(income: number, status: FilingStatus): number {
   for (const [max, rate] of BRACKETS[status]) {
     if (income <= max) return rate;
   }
@@ -92,7 +102,7 @@ export interface TaxDeductionOutputs {
   deductiblePropertyTax: number;
   /** Sum of deductible interest + property tax */
   totalDeductibleFromMortgage: number;
-  /** 2024 standard deduction for the filing status */
+  /** Standard deduction for the filing status (TAX_YEAR) */
   standardDeduction: number;
   /** Amount above the standard deduction (marginal itemizing benefit) */
   deductionAboveStandard: number;
@@ -117,7 +127,7 @@ export interface TaxDeductionOutputs {
 
 export function calculateTaxDeduction(inputs: TaxDeductionInputs): TaxDeductionOutputs {
   const mortgageCap = MORTGAGE_CAP[inputs.filingStatus];
-  const saltCap = SALT_CAP[inputs.filingStatus];
+  const saltCap = saltCapFor(inputs.filingStatus, inputs.estimatedTaxableIncome);
   const stdDeduction = STANDARD_DEDUCTION[inputs.filingStatus];
 
   const mortgageBalanceCapped = inputs.mortgageBalance > mortgageCap;

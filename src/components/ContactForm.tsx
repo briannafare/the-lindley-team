@@ -143,7 +143,7 @@ export default function ContactForm({
           className="mt-0.5 h-5 w-5 shrink-0 accent-orange"
         />
         <span>
-          I agree to receive calls and texts from The Lindley Team at Movement Mortgage about my
+          I agree to receive calls and texts from The ChandlerLindley Team at Movement Mortgage about my
           inquiry, including by autodialer or prerecorded message. Message/data rates may apply,
           message frequency varies, reply STOP to opt out. This isn&apos;t a condition of getting a
           quote — you can also reach us by phone or email. See our{" "}

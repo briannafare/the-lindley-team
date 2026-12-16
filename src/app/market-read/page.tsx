@@ -12,7 +12,7 @@ import Footer from "@/components/Footer";
 const FORM_ID = "be9tK3J2ZrtgKu3KTxYZ";
 
 export const metadata: Metadata = {
-  title: "The Portland Market Read",
+  title: "Portland Housing Market Report: The Market Read",
   description:
     "A once-a-month read on what Portland's housing numbers did, where they came from, and how the metro figure compares to the neighborhoods underneath it.",
   alternates: { canonical: "https://thelindleyteam.com/market-read" },
@@ -32,8 +32,8 @@ const MARKET_READ_LD = {
   datePublished: MARKET_READ_PUBLISHED,
   dateModified: MARKET_READ_MODIFIED,
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://thelindleyteam.com/market-read" },
-  author: { "@type": "Organization", name: "The Lindley Team", "@id": "https://thelindleyteam.com/#lindleyteam" },
-  publisher: { "@type": "Organization", name: "The Lindley Team", "@id": "https://thelindleyteam.com/#lindleyteam" },
+  author: { "@type": "Organization", name: "The ChandlerLindley Team", "@id": "https://thelindleyteam.com/#lindleyteam" },
+  publisher: { "@type": "Organization", name: "The ChandlerLindley Team", "@id": "https://thelindleyteam.com/#lindleyteam" },
   isBasedOn: { "@type": "Dataset", name: "RMLS monthly Portland sales figures", publisher: { "@type": "Organization", name: "RMLS" } },
   citation: "Data source: RMLS monthly Portland sales figures.",
 };
@@ -49,6 +49,7 @@ export default function MarketReadPage() {
       <main className="bg-paper pt-[clamp(24px,5vh,56px)] pb-[clamp(56px,8vw,120px)]">
         <div className="max-w-[720px] mx-auto px-5 lg:px-[54px]">
           <h1 className="font-serif font-semibold text-[clamp(36px,6vw,64px)] leading-[0.95] tracking-[-0.02em]">
+            <span className="block font-sans not-italic text-[0.72rem] font-bold tracking-[0.2em] uppercase text-ink-light leading-normal mb-4">Portland housing market report</span>
             The Portland Market Read
           </h1>
 

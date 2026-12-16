@@ -61,6 +61,36 @@ const services = [
     desc: "Access your home's equity without monthly payments. 62+.",
     shape: <><circle cx="24" cy="24" r="22" stroke="#3554D9" strokeWidth="1.5" fill="none" /><line x1="2" y1="24" x2="46" y2="24" stroke="#3554D9" strokeWidth="1.5" /></>,
   },
+  {
+    num: "11", name: "Conventional Loans", href: "/services/conventional",
+    desc: "The loan most Portland buyers end up with. As little as 3% down with solid credit.",
+    shape: <circle cx="24" cy="24" r="14" stroke="#EF4434" strokeWidth="1.5" fill="none" />,
+  },
+  {
+    num: "12", name: "USDA Loans", href: "/services/usda",
+    desc: "Zero down for homes outside the city core. More of the metro qualifies than you'd guess.",
+    shape: <polygon points="24,4 44,44 4,44" stroke="#3554D9" strokeWidth="1.5" fill="none" />,
+  },
+  {
+    num: "13", name: "New Construction", href: "/services/new-construction",
+    desc: "Building or buying new? The financing has more moving parts. We keep them in order.",
+    shape: <rect x="6" y="14" width="36" height="28" stroke="#EF4434" strokeWidth="1.5" fill="none" />,
+  },
+  {
+    num: "14", name: "Bank Statement Loans", href: "/services/bank-statement",
+    desc: "Self-employed and your tax returns undersell you? Your bank statements can qualify you instead.",
+    shape: <><rect x="4" y="10" width="40" height="28" rx="3" stroke="#3554D9" strokeWidth="1.5" fill="none" /><line x1="4" y1="18" x2="44" y2="18" stroke="#3554D9" strokeWidth="1.5" /></>,
+  },
+  {
+    num: "15", name: "DSCR Investor Loans", href: "/services/dscr",
+    desc: "The property qualifies, not your paycheck. Rental cash flow is the whole application.",
+    shape: <polygon points="24,2 46,24 24,46 2,24" stroke="#EF4434" strokeWidth="1.5" fill="none" />,
+  },
+  {
+    num: "16", name: "Down Payment Assistance", href: "/services/down-payment-assistance",
+    desc: "Oregon and Washington will help with your down payment. Most buyers never check.",
+    shape: <><circle cx="24" cy="24" r="22" stroke="#3554D9" strokeWidth="1.5" fill="none" /><line x1="24" y1="10" x2="24" y2="38" stroke="#3554D9" strokeWidth="1.5" /></>,
+  },
 ];
 
 export default function ServicesList() {

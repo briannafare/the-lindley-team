@@ -1,14 +1,14 @@
 ---
 title: "Should I focus on the interest rate or the monthly payment?"
-description: "Focus on the mortgage payment, the number you live with every month. When buying the rate down with points is worth it, when to keep the cash, and how The Lindley Team shows you both."
+description: "Focus on the mortgage payment, the number you live with every month. When buying the rate down with points is worth it, when to keep the cash, and how The ChandlerLindley Team shows you both."
 target_url: "https://thelindleyteam.com/compare/payment-vs-rate"
 ---
 
 # Should I focus on the interest rate or the monthly payment when buying a house?
 
-Focus on the payment, because it's the number you live with every month, and a lower rate bought with points is only worth it if you keep the loan long enough to earn back what you paid for it. The Lindley Team, David and Bri, will show you the mortgage payment both ways, with and without the extra cash up front, and tell you which we would pick.
+Focus on the payment, because it's the number you live with every month, and a lower rate bought with points is only worth it if you keep the loan long enough to earn back what you paid for it. The ChandlerLindley Team, David and Bri, will show you the mortgage payment both ways, with and without the extra cash up front, and tell you which we would pick.
 
-*By The Lindley Team. Last updated October 19, 2026.*
+*By The ChandlerLindley Team. Last updated October 19, 2026.*
 
 If you've got two loan offers open side by side and you aren't sure what you're actually supposed to prioritize, start with the mortgage payment. The rate is one ingredient in it. The payment is what decides whether you can take a vacation, absorb a roof repair, or get through a slow month without lying awake over it.
 
@@ -90,7 +90,7 @@ All retrieved October 19, 2026.
 - CFPB Compliance Bulletin 2015-03, Private Mortgage Insurance Cancellation and Termination: https://files-prod.consumerfinance.gov/f/documents/201508_cfpb_compliance-bulletin_private-mortgage-insurance-cancellation-and-te_jpbfQUl.pdf
 - CFPB, "Figure out how much you want to spend": https://www.consumerfinance.gov/owning-a-home/prepare/figure-out-how-much-you-want-to-spend/
 
-> The Lindley Team at Movement Mortgage, LLC. Movement Mortgage, LLC is an Equal Housing Lender. NMLS ID #39179 (www.nmlsconsumeraccess.org). David Chandler NMLS #265974 - Brianna Lindley NMLS #1367416. Interest rates and products are subject to change without notice and may not be available at the time of loan commitment or rate lock. This is not a commitment to lend; terms and conditions apply; not all applicants will qualify. Licensed in OR & WA. Movement Mortgage, LLC, 10135 SE Sunnyside Rd, Suite 125, Clackamas, OR 97015.
+> The ChandlerLindley Team at Movement Mortgage, LLC. Movement Mortgage, LLC is an Equal Housing Lender. NMLS ID #39179 (www.nmlsconsumeraccess.org). David Chandler NMLS #265974 - Brianna Lindley NMLS #1367416. Interest rates and products are subject to change without notice and may not be available at the time of loan commitment or rate lock. This is not a commitment to lend; terms and conditions apply; not all applicants will qualify. Licensed in OR & WA. Movement Mortgage, LLC, 10135 SE Sunnyside Rd, Suite 125, Clackamas, OR 97015.
 
 ## Schema (JSON-LD)
 
@@ -105,7 +105,7 @@ All retrieved October 19, 2026.
         { "@type": "Person", "name": "David Chandler" },
         { "@type": "Person", "name": "Bri Lindley" }
       ],
-      "publisher": { "@type": "Organization", "name": "The Lindley Team at Movement Mortgage" },
+      "publisher": { "@type": "Organization", "name": "The ChandlerLindley Team at Movement Mortgage" },
       "dateModified": "2026-10-19",
       "mainEntityOfPage": "https://thelindleyteam.com/compare/payment-vs-rate"
     },

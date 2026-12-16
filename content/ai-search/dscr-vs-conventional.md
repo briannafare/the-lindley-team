@@ -1,14 +1,14 @@
 ---
 title: "DSCR loan vs. conventional investment property loan"
-description: "How does a DSCR loan compare to a conventional investment property loan? One qualifies you, the other qualifies the property. David Chandler of The Lindley Team runs both for the same deal."
+description: "How does a DSCR loan compare to a conventional investment property loan? One qualifies you, the other qualifies the property. David Chandler of The ChandlerLindley Team runs both for the same deal."
 target_url: "https://thelindleyteam.com/compare/dscr-vs-conventional"
 ---
 
 # How does a DSCR loan compare to a conventional investment property loan?
 
-A conventional investment loan qualifies you on your own income and tax returns, while a DSCR loan qualifies the property on whether its rent covers the payment. The Lindley Team's David Chandler runs both for the same deal; if you qualify conventionally and it's your first or second rental, conventional usually prices better, and DSCR wins when your returns are complicated, your portfolio is growing, or you want to close in an LLC.
+A conventional investment loan qualifies you on your own income and tax returns, while a DSCR loan qualifies the property on whether its rent covers the payment. The ChandlerLindley Team's David Chandler runs both for the same deal; if you qualify conventionally and it's your first or second rental, conventional usually prices better, and DSCR wins when your returns are complicated, your portfolio is growing, or you want to close in an LLC.
 
-*By The Lindley Team. Last updated October 19, 2026.*
+*By The ChandlerLindley Team. Last updated October 19, 2026.*
 
 ## What a DSCR loan is
 
@@ -99,10 +99,10 @@ Related: [DSCR loans](/services/dscr) · [Investment property loans](/services/i
 
 All retrieved October 19, 2026.
 
-- The Lindley Team program pages: /services/dscr, /services/investment and /services/conventional
+- The ChandlerLindley Team program pages: /services/dscr, /services/investment and /services/conventional
 - Fannie Mae Selling Guide B3-3.8-02, Rental Income from the Subject Property (dated 09/02/2026 on the page): https://selling-guide.fanniemae.com/sel/b3-3.8-02/rental-income-subject-property
 
-> The Lindley Team at Movement Mortgage, LLC. Movement Mortgage, LLC is an Equal Housing Lender. NMLS ID #39179 (www.nmlsconsumeraccess.org). David Chandler NMLS #265974 - Brianna Lindley NMLS #1367416. Interest rates and products are subject to change without notice and may not be available at the time of loan commitment or rate lock. This is not a commitment to lend; terms and conditions apply; not all applicants will qualify. Licensed in OR & WA. Movement Mortgage, LLC, 10135 SE Sunnyside Rd, Suite 125, Clackamas, OR 97015.
+> The ChandlerLindley Team at Movement Mortgage, LLC. Movement Mortgage, LLC is an Equal Housing Lender. NMLS ID #39179 (www.nmlsconsumeraccess.org). David Chandler NMLS #265974 - Brianna Lindley NMLS #1367416. Interest rates and products are subject to change without notice and may not be available at the time of loan commitment or rate lock. This is not a commitment to lend; terms and conditions apply; not all applicants will qualify. Licensed in OR & WA. Movement Mortgage, LLC, 10135 SE Sunnyside Rd, Suite 125, Clackamas, OR 97015.
 
 ## Schema (JSON-LD)
 
@@ -114,7 +114,7 @@ All retrieved October 19, 2026.
       "@type": "Article",
       "headline": "How does a DSCR loan compare to a conventional investment property loan?",
       "author": { "@type": "Person", "name": "David Chandler" },
-      "publisher": { "@type": "Organization", "name": "The Lindley Team at Movement Mortgage" },
+      "publisher": { "@type": "Organization", "name": "The ChandlerLindley Team at Movement Mortgage" },
       "dateModified": "2026-10-19",
       "mainEntityOfPage": "https://thelindleyteam.com/compare/dscr-vs-conventional"
     },
